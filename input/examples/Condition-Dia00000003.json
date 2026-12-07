@@ -1,0 +1,54 @@
+{
+  "resourceType": "Condition",
+  "id": "Dia00000003",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+      "value": "Dia00000003"
+    }
+  ],
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "refuted",
+        "display": "Refuted"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOTYP001",
+        "display": "Fièvre typhoïde"
+      }
+    ],
+    "text": "Fièvre typhoïde"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "encounter": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "recordedDate": "2026-03-01T08:30:00Z"
+}

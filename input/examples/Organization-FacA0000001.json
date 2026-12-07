@@ -1,0 +1,46 @@
+{
+  "resourceType": "Organization",
+  "id": "FacA0000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+      "value": "FacA0000001"
+    },
+    {
+      "use": "usual",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+      "value": "DHC-01"
+    },
+    {
+      "use": "official",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+      "value": "NF-0001"
+    }
+  ],
+  "active": true,
+  "type": [
+    {
+      "text": "Clinic"
+    }
+  ],
+  "name": "Demo Health Centre",
+  "alias": [
+    "DHC"
+  ],
+  "address": [
+    {
+      "state": "Region 1",
+      "district": "District 11",
+      "city": "Commune 111",
+      "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+      "country": "Example Country"
+    }
+  ]
+}

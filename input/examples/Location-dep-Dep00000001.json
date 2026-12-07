@@ -1,0 +1,25 @@
+{
+  "resourceType": "Location",
+  "id": "dep-Dep00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/department",
+      "value": "Dep00000001"
+    }
+  ],
+  "status": "active",
+  "name": "Laboratoire",
+  "description": "Laboratoire central",
+  "mode": "instance",
+  "managingOrganization": {
+    "reference": "Organization/FacA0000001",
+    "display": "Demo Health Centre"
+  }
+}

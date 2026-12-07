@@ -1,0 +1,49 @@
+{
+  "resourceType": "AllergyIntolerance",
+  "id": "All00000002",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-allergy-intolerance"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/allergy",
+      "value": "All00000002"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+        "code": "resolved",
+        "display": "Resolved"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "criticality": "low",
+  "code": {
+    "coding": [
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOPOL001",
+        "display": "Pollen"
+      }
+    ],
+    "text": "Pollen"
+  },
+  "patient": {
+    "reference": "Patient/Pat00000001"
+  }
+}

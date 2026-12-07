@@ -1,0 +1,44 @@
+{
+  "resourceType": "ServiceRequest",
+  "id": "Ord00000003",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+      "value": "Ord00000003"
+    }
+  ],
+  "status": "revoked",
+  "intent": "order",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "108252007",
+          "display": "Laboratory procedure"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOHB0001",
+        "display": "Hémoglobine"
+      }
+    ],
+    "text": "Hémoglobine"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "authoredOn": "2026-03-01T08:40:00Z"
+}

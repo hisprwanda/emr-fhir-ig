@@ -1,0 +1,1207 @@
+{
+  "resourceType": "Bundle",
+  "id": "patient-everything",
+  "type": "searchset",
+  "total": 17,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://ehr.demo-hospital.test/fhir/Patient/Pat00000001/$everything?_count=100&_offset=0"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Patient/Pat00000001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "Pat00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+            "value": "Pat00000001"
+          },
+          {
+            "use": "official",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-id",
+            "value": "NID-0001",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "NI"
+                }
+              ],
+              "text": "Carte nationale"
+            }
+          },
+          {
+            "use": "usual",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/mrn",
+            "value": "MRN-55",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR"
+                }
+              ],
+              "text": "Numéro de Dossier Médical"
+            }
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Example",
+            "given": [
+              "Ann"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+0000000002",
+            "use": "mobile"
+          },
+          {
+            "system": "phone",
+            "value": "+0000000003"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1990-05-17",
+        "address": [
+          {
+            "state": "Region 1",
+            "district": "District 11",
+            "city": "Commune 111",
+            "line": [
+              "Village A"
+            ],
+            "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+            "country": "Example Country"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Encounter/visit-Vis00000001",
+      "resource": {
+        "resourceType": "Encounter",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP",
+          "display": "inpatient encounter"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "period": {
+          "start": "2026-03-01T08:00:00Z",
+          "end": "2026-03-02T09:00:00Z"
+        },
+        "serviceProvider": {
+          "reference": "Organization/FacA0000001",
+          "display": "Demo Health Centre"
+        },
+        "id": "visit-Vis00000001",
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/visit",
+            "value": "Vis00000001"
+          }
+        ],
+        "type": [
+          {
+            "text": "Hospitalisation"
+          }
+        ],
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "Condition/Dia00000001"
+            },
+            "rank": 1
+          },
+          {
+            "condition": {
+              "reference": "Condition/Dia00000002"
+            },
+            "rank": 2
+          }
+        ],
+        "hospitalization": {
+          "dischargeDisposition": {
+            "text": "Guéri"
+          }
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Encounter/Enc00000001",
+      "resource": {
+        "resourceType": "Encounter",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "period": {
+          "start": "2026-03-01T08:10:00Z"
+        },
+        "serviceProvider": {
+          "reference": "Organization/FacA0000001",
+          "display": "Demo Health Centre"
+        },
+        "id": "Enc00000001",
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/encounter",
+            "value": "Enc00000001"
+          }
+        ],
+        "type": [
+          {
+            "text": "Consultation"
+          }
+        ],
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/Prov0000001",
+              "display": "John Peter Demo"
+            }
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "reference": "Location/dep-Dep00000001",
+              "display": "Consultation externe"
+            }
+          }
+        ],
+        "partOf": {
+          "reference": "Encounter/visit-Vis00000002"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Condition/Dia00000001",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "Dia00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "extension": [
+          {
+            "url": "https://fhir.hisprwanda.org/ehr/StructureDefinition/condition-case-status",
+            "extension": [
+              {
+                "url": "caseStatus",
+                "valueCode": "NEW_CASE"
+              },
+              {
+                "url": "chronicity",
+                "valueCode": "NEW"
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+            "value": "Dia00000001"
+          }
+        ],
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "encounter-diagnosis",
+                "display": "Encounter Diagnosis"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://id.who.int/icd/release/11/mms",
+              "code": "1F4Z",
+              "display": "Malaria, unspecified"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOMAL001",
+              "display": "Paludisme"
+            }
+          ],
+          "text": "Paludisme"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "onsetDateTime": "2026-03-01T08:30:00Z",
+        "recordedDate": "2026-03-01T08:30:00Z"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/AllergyIntolerance/All00000001",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "All00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-allergy-intolerance"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/allergy",
+            "value": "All00000001"
+          }
+        ],
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          "medication"
+        ],
+        "criticality": "high",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "J01CE01",
+              "display": "Benzylpenicillin"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOPEN001",
+              "display": "Pénicilline"
+            }
+          ],
+          "text": "Pénicilline"
+        },
+        "patient": {
+          "reference": "Patient/Pat00000001"
+        },
+        "onsetDateTime": "2019-06-01",
+        "recordedDate": "2026-03-02T09:15:00Z",
+        "note": [
+          {
+            "text": "Signalé par la patiente"
+          }
+        ],
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Urticaire"
+              }
+            ],
+            "severity": "severe"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Observation/Obs00000002",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Obs00000002",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+            "value": "Obs00000002"
+          }
+        ],
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOMQGGYJAX296298",
+              "display": "Fréquence Cardiaque"
+            }
+          ],
+          "text": "Fréquence Cardiaque"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "effectiveDateTime": "2026-03-01T08:20:00Z",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "bpm",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Observation/Obs00000007",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Obs00000007",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+            "value": "Obs00000007"
+          }
+        ],
+        "basedOn": [
+          {
+            "reference": "ServiceRequest/Ord00000001"
+          }
+        ],
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Glucose [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOGLU001",
+              "display": "Glycémie"
+            }
+          ],
+          "text": "Glycémie"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "effectiveDateTime": "2026-03-01T08:20:00Z",
+        "valueQuantity": {
+          "value": 180,
+          "unit": "mg/dl",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "specimen": {
+          "reference": "Specimen/Smp00000001"
+        },
+        "referenceRange": [
+          {
+            "low": {
+              "value": 70,
+              "unit": "mg/dl",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 110,
+              "unit": "mg/dl",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/ServiceRequest/Ord00000001",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "Ord00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+            "value": "Ord00000001"
+          }
+        ],
+        "requisition": {
+          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/requisition",
+          "value": "REQ-2026-0001"
+        },
+        "status": "active",
+        "intent": "order",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "108252007",
+                "display": "Laboratory procedure"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Glucose [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOGLU001",
+              "display": "Glycémie"
+            }
+          ],
+          "text": "Glycémie"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "authoredOn": "2026-03-01T08:40:00Z",
+        "requester": {
+          "reference": "Practitioner/Prov0000001",
+          "display": "John Peter Demo"
+        },
+        "specimen": [
+          {
+            "reference": "Specimen/Smp00000001"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Specimen/Smp00000001",
+      "resource": {
+        "resourceType": "Specimen",
+        "id": "Smp00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/specimen",
+            "value": "Smp00000001"
+          }
+        ],
+        "accessionIdentifier": {
+          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/accession",
+          "value": "ACC-0001"
+        },
+        "status": "available",
+        "type": {
+          "text": "Sang veineux"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "request": [
+          {
+            "reference": "ServiceRequest/Ord00000001"
+          }
+        ],
+        "collection": {
+          "collectedDateTime": "2026-03-01T08:45:00Z",
+          "collector": {
+            "reference": "Practitioner/Prov0000001",
+            "display": "John Peter Demo"
+          }
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/DiagnosticReport/Ord00000001",
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "Ord00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-diagnostic-report"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/lab-report",
+            "value": "Ord00000001"
+          }
+        ],
+        "basedOn": [
+          {
+            "reference": "ServiceRequest/Ord00000001"
+          }
+        ],
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "code": "LAB",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Glucose [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOGLU001",
+              "display": "Glycémie"
+            }
+          ],
+          "text": "Glycémie"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "issued": "2026-03-02T09:15:00Z",
+        "specimen": [
+          {
+            "reference": "Specimen/Smp00000001"
+          }
+        ],
+        "result": [
+          {
+            "reference": "Observation/Obs00000007"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/MedicationRequest/Pri00000001",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "Pri00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription-item",
+            "value": "Pri00000001"
+          }
+        ],
+        "status": "active",
+        "intent": "order",
+        "priority": "urgent",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "J01CA04",
+              "display": "amoxicillin"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+              "code": "J01CA04"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOAMX001",
+              "display": "Amoxicilline"
+            }
+          ],
+          "text": "Amoxicilline 500 mg"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "authoredOn": "2026-03-01T09:00:00Z",
+        "requester": {
+          "reference": "Practitioner/Prov0000001",
+          "display": "John Peter Demo"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/Dia00000001"
+          }
+        ],
+        "groupIdentifier": {
+          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription",
+          "value": "RX-0001"
+        },
+        "dosageInstruction": [
+          {
+            "text": "500 mg oral, BID for 5 days",
+            "timing": {
+              "code": {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-GTSAbbreviation",
+                    "code": "BID"
+                  }
+                ],
+                "text": "BID"
+              },
+              "repeat": {
+                "boundsDuration": {
+                  "value": 5,
+                  "unit": "days",
+                  "system": "http://unitsofmeasure.org",
+                  "code": "d"
+                }
+              }
+            },
+            "route": {
+              "text": "oral"
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 500,
+                  "unit": "mg"
+                }
+              }
+            ]
+          }
+        ],
+        "dispenseRequest": {
+          "quantity": {
+            "value": 10
+          },
+          "numberOfRepeatsAllowed": 0
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/MedicationDispense/Dsl00000001",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "Dsl00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-dispense"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/dispense-line",
+            "value": "Dsl00000001"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "J01CA04",
+              "display": "amoxicillin"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+              "code": "J01CA04"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOAMX001",
+              "display": "Amoxicilline"
+            }
+          ],
+          "text": "Amoxicilline 500 mg"
+        },
+        "subject": {
+          "reference": "Patient/Pat00000001"
+        },
+        "context": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "performer": [
+          {
+            "actor": {
+              "reference": "Practitioner/Prov0000002",
+              "display": "Beth Sample"
+            }
+          }
+        ],
+        "authorizingPrescription": [
+          {
+            "reference": "MedicationRequest/Pri00000001"
+          }
+        ],
+        "quantity": {
+          "value": 10
+        },
+        "whenHandedOver": "2026-03-01T10:00:00Z",
+        "dosageInstruction": [
+          {
+            "text": "1 comprimé matin et soir"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Immunization/Imm00000001",
+      "resource": {
+        "resourceType": "Immunization",
+        "id": "Imm00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-immunization"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/immunization",
+            "value": "Imm00000001"
+          }
+        ],
+        "status": "completed",
+        "vaccineCode": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "J07AN01",
+              "display": "tuberculosis, live attenuated"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOBCG001",
+              "display": "Vaccin BCG"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/vaccine",
+              "code": "BCG",
+              "display": "BCG"
+            }
+          ],
+          "text": "BCG"
+        },
+        "patient": {
+          "reference": "Patient/Pat00000001"
+        },
+        "encounter": {
+          "reference": "Encounter/Enc00000001"
+        },
+        "occurrenceDateTime": "2026-03-01",
+        "primarySource": true,
+        "manufacturer": {
+          "display": "Serum Institute"
+        },
+        "lotNumber": "LOT-7",
+        "expirationDate": "2027-01-31",
+        "site": {
+          "text": "LEFT_ARM"
+        },
+        "route": {
+          "text": "ID"
+        },
+        "doseQuantity": {
+          "value": 0.05,
+          "unit": "mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL"
+        },
+        "performer": [
+          {
+            "actor": {
+              "reference": "Practitioner/Prov0000002",
+              "display": "Beth Sample"
+            }
+          }
+        ],
+        "note": [
+          {
+            "text": "Adverse reaction: Rougeur au point d'injection"
+          }
+        ],
+        "reaction": [
+          {
+            "reported": true
+          }
+        ],
+        "protocolApplied": [
+          {
+            "doseNumberPositiveInt": 1
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Location/FacA0000001",
+      "resource": {
+        "resourceType": "Location",
+        "id": "FacA0000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/facility",
+            "value": "FacA0000001"
+          }
+        ],
+        "status": "active",
+        "name": "Demo Health Centre",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "si",
+              "display": "Site"
+            }
+          ]
+        },
+        "address": {
+          "state": "Region 1",
+          "city": "Commune 111",
+          "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+          "country": "Example Country"
+        },
+        "managingOrganization": {
+          "reference": "Organization/FacA0000001",
+          "display": "Demo Health Centre"
+        }
+      },
+      "search": {
+        "mode": "include"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Location/dep-Dep00000001",
+      "resource": {
+        "resourceType": "Location",
+        "id": "dep-Dep00000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/department",
+            "value": "Dep00000001"
+          }
+        ],
+        "status": "active",
+        "name": "Laboratoire",
+        "description": "Laboratoire central",
+        "mode": "instance",
+        "managingOrganization": {
+          "reference": "Organization/FacA0000001",
+          "display": "Demo Health Centre"
+        }
+      },
+      "search": {
+        "mode": "include"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Organization/FacA0000001",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "FacA0000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "value": "FacA0000001"
+          },
+          {
+            "use": "usual",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "value": "DHC-01"
+          },
+          {
+            "use": "official",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "value": "NF-0001"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "text": "Clinic"
+          }
+        ],
+        "name": "Demo Health Centre",
+        "alias": [
+          "DHC"
+        ],
+        "address": [
+          {
+            "state": "Region 1",
+            "district": "District 11",
+            "city": "Commune 111",
+            "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+            "country": "Example Country"
+          }
+        ]
+      },
+      "search": {
+        "mode": "include"
+      }
+    },
+    {
+      "fullUrl": "https://ehr.demo-hospital.test/fhir/Practitioner/Prov0000001",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "Prov0000001",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner"
+          ],
+          "lastUpdated": "2026-03-02T09:15:00Z"
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner",
+            "value": "Prov0000001"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MD"
+                }
+              ],
+              "text": "Licence"
+            },
+            "system": "https://fhir.hisprwanda.org/ehr/sid/practitioner-licence",
+            "value": "LIC-123",
+            "period": {
+              "end": "2027-12-31"
+            }
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Demo",
+            "given": [
+              "John",
+              "Peter"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+0000000001",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "jp@example.org"
+          }
+        ],
+        "gender": "male"
+      },
+      "search": {
+        "mode": "include"
+      }
+    }
+  ]
+}

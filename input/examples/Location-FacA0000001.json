@@ -1,0 +1,39 @@
+{
+  "resourceType": "Location",
+  "id": "FacA0000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/facility",
+      "value": "FacA0000001"
+    }
+  ],
+  "status": "active",
+  "name": "Demo Health Centre",
+  "mode": "instance",
+  "physicalType": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+        "code": "si",
+        "display": "Site"
+      }
+    ]
+  },
+  "address": {
+    "state": "Region 1",
+    "city": "Commune 111",
+    "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+    "country": "Example Country"
+  },
+  "managingOrganization": {
+    "reference": "Organization/FacA0000001",
+    "display": "Demo Health Centre"
+  }
+}

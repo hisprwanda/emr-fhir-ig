@@ -1,0 +1,11 @@
+{
+  "resourceType": "OperationOutcome",
+  "id": "unknown-search-parameter",
+  "issue": [
+    {
+      "severity": "error",
+      "code": "invalid",
+      "diagnostics": "Unknown search parameter(s): colour"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resourceType": "Bundle",
+  "id": "lab-referral-accepted",
+  "type": "transaction-response",
+  "entry": [
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "201 Created",
+        "location": "Task/Tsk00000001/_history/1"
+      }
+    }
+  ]
+}

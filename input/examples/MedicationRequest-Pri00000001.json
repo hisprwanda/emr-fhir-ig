@@ -1,0 +1,100 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "Pri00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription-item",
+      "value": "Pri00000001"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "priority": "urgent",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "J01CA04",
+        "display": "amoxicillin"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+        "code": "J01CA04"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOAMX001",
+        "display": "Amoxicilline"
+      }
+    ],
+    "text": "Amoxicilline 500 mg"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "encounter": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "authoredOn": "2026-03-01T09:00:00Z",
+  "requester": {
+    "reference": "Practitioner/Prov0000001",
+    "display": "John Peter Demo"
+  },
+  "reasonReference": [
+    {
+      "reference": "Condition/Dia00000001"
+    }
+  ],
+  "groupIdentifier": {
+    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription",
+    "value": "RX-0001"
+  },
+  "dosageInstruction": [
+    {
+      "text": "500 mg oral, BID for 5 days",
+      "timing": {
+        "code": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-GTSAbbreviation",
+              "code": "BID"
+            }
+          ],
+          "text": "BID"
+        },
+        "repeat": {
+          "boundsDuration": {
+            "value": 5,
+            "unit": "days",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        }
+      },
+      "route": {
+        "text": "oral"
+      },
+      "doseAndRate": [
+        {
+          "doseQuantity": {
+            "value": 500,
+            "unit": "mg"
+          }
+        }
+      ]
+    }
+  ],
+  "dispenseRequest": {
+    "quantity": {
+      "value": 10
+    },
+    "numberOfRepeatsAllowed": 0
+  }
+}

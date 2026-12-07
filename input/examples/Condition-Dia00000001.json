@@ -1,0 +1,84 @@
+{
+  "resourceType": "Condition",
+  "id": "Dia00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "extension": [
+    {
+      "url": "https://fhir.hisprwanda.org/ehr/StructureDefinition/condition-case-status",
+      "extension": [
+        {
+          "url": "caseStatus",
+          "valueCode": "NEW_CASE"
+        },
+        {
+          "url": "chronicity",
+          "valueCode": "NEW"
+        }
+      ]
+    }
+  ],
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+      "value": "Dia00000001"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active",
+        "display": "Active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://id.who.int/icd/release/11/mms",
+        "code": "1F4Z",
+        "display": "Malaria, unspecified"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOMAL001",
+        "display": "Paludisme"
+      }
+    ],
+    "text": "Paludisme"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "encounter": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "onsetDateTime": "2026-03-01T08:30:00Z",
+  "recordedDate": "2026-03-01T08:30:00Z"
+}

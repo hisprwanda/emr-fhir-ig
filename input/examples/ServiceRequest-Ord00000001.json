@@ -1,0 +1,65 @@
+{
+  "resourceType": "ServiceRequest",
+  "id": "Ord00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+      "value": "Ord00000001"
+    }
+  ],
+  "requisition": {
+    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/requisition",
+    "value": "REQ-2026-0001"
+  },
+  "status": "active",
+  "intent": "order",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "108252007",
+          "display": "Laboratory procedure"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "2345-7",
+        "display": "Glucose [Mass/volume] in Serum or Plasma"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOGLU001",
+        "display": "Glycémie"
+      }
+    ],
+    "text": "Glycémie"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "encounter": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "authoredOn": "2026-03-01T08:40:00Z",
+  "requester": {
+    "reference": "Practitioner/Prov0000001",
+    "display": "John Peter Demo"
+  },
+  "specimen": [
+    {
+      "reference": "Specimen/Smp00000001"
+    }
+  ]
+}

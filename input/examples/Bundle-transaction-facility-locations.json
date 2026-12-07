@@ -1,0 +1,174 @@
+{
+  "resourceType": "Bundle",
+  "id": "transaction-facility-locations",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:4d3c4eeb-8aa9-5d16-803f-dd00a7405076",
+      "resource": {
+        "resourceType": "Organization",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "value": "FacA0000001"
+          },
+          {
+            "use": "usual",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "value": "DHC-01"
+          },
+          {
+            "use": "official",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "value": "NF-0001"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "text": "Clinic"
+          }
+        ],
+        "name": "Demo Health Centre",
+        "alias": [
+          "DHC"
+        ],
+        "address": [
+          {
+            "state": "Region 1",
+            "district": "District 11",
+            "city": "Commune 111",
+            "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+            "country": "Example Country"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a7baa257-5fb8-58e8-bc8b-392d9b594f32",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/facility",
+            "value": "FacA0000001"
+          }
+        ],
+        "status": "active",
+        "name": "Demo Health Centre",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "si",
+              "display": "Site"
+            }
+          ]
+        },
+        "address": {
+          "state": "Region 1",
+          "city": "Commune 111",
+          "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+          "country": "Example Country"
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:4d3c4eeb-8aa9-5d16-803f-dd00a7405076",
+          "display": "Demo Health Centre"
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Ffacility%7CFacA0000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8e4428c6-5600-5427-8ebb-ed4c50f5cba0",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/department",
+            "value": "Dep00000001"
+          }
+        ],
+        "status": "active",
+        "name": "Laboratoire",
+        "description": "Laboratoire central",
+        "mode": "instance",
+        "managingOrganization": {
+          "reference": "urn:uuid:4d3c4eeb-8aa9-5d16-803f-dd00a7405076",
+          "display": "Demo Health Centre"
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fdepartment%7CDep00000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3c3c1283-7864-539c-9816-90f30a72f809",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/ward",
+            "value": "Ward0000001"
+          }
+        ],
+        "status": "inactive",
+        "name": "Maternité",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "wa",
+              "display": "Ward"
+            }
+          ]
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:4d3c4eeb-8aa9-5d16-803f-dd00a7405076",
+          "display": "Demo Health Centre"
+        },
+        "partOf": {
+          "reference": "urn:uuid:a7baa257-5fb8-58e8-bc8b-392d9b594f32",
+          "display": "Demo Health Centre"
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fward%7CWard0000001"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resourceType": "Specimen",
+  "id": "Smp00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/specimen",
+      "value": "Smp00000001"
+    }
+  ],
+  "accessionIdentifier": {
+    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/accession",
+    "value": "ACC-0001"
+  },
+  "status": "available",
+  "type": {
+    "text": "Sang veineux"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "request": [
+    {
+      "reference": "ServiceRequest/Ord00000001"
+    }
+  ],
+  "collection": {
+    "collectedDateTime": "2026-03-01T08:45:00Z",
+    "collector": {
+      "reference": "Practitioner/Prov0000001",
+      "display": "John Peter Demo"
+    }
+  }
+}

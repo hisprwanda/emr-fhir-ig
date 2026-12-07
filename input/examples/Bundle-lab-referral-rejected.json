@@ -1,0 +1,33 @@
+{
+  "resourceType": "Bundle",
+  "id": "lab-referral-rejected",
+  "type": "transaction-response",
+  "entry": [
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "200 OK"
+      }
+    },
+    {
+      "response": {
+        "status": "201 Created",
+        "location": "Task/Tsk00000002/_history/1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "resourceType": "Bundle",
+  "id": "lab-referral",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:bd14389d-8d99-53b5-95d4-0a82dc3241be",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+            "value": "Pat00000001"
+          },
+          {
+            "use": "official",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-id",
+            "value": "NID-0001",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "NI"
+                }
+              ],
+              "text": "Carte nationale"
+            }
+          },
+          {
+            "use": "usual",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/mrn",
+            "value": "MRN-55",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR"
+                }
+              ],
+              "text": "Numéro de Dossier Médical"
+            }
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Example",
+            "given": [
+              "Ann"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+0000000002",
+            "use": "mobile"
+          },
+          {
+            "system": "phone",
+            "value": "+0000000003"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1990-05-17",
+        "address": [
+          {
+            "state": "Region 1",
+            "district": "District 11",
+            "city": "Commune 111",
+            "line": [
+              "Village A"
+            ],
+            "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+            "country": "Example Country"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Patient?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4fa58b44-f377-5312-aa29-960e7199cde0",
+      "resource": {
+        "resourceType": "Organization",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "value": "FacA0000001"
+          },
+          {
+            "use": "usual",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "value": "DHC-01"
+          },
+          {
+            "use": "official",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "value": "NF-0001"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "text": "Clinic"
+          }
+        ],
+        "name": "Demo Health Centre",
+        "alias": [
+          "DHC"
+        ],
+        "address": [
+          {
+            "state": "Region 1",
+            "district": "District 11",
+            "city": "Commune 111",
+            "text": "Region 1, District 11, Sector 111, Commune 111, Village A, Example Country",
+            "country": "Example Country"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:90107688-52c9-55e0-914c-d27d371fcea2",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+            "value": "Ord00000001"
+          }
+        ],
+        "requisition": {
+          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/requisition",
+          "value": "REQ-2026-0001"
+        },
+        "status": "active",
+        "intent": "order",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "108252007",
+                "display": "Laboratory procedure"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Glucose [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "code": "DEMOGLU001",
+              "display": "Glycémie"
+            }
+          ],
+          "text": "Glycémie"
+        },
+        "subject": {
+          "reference": "urn:uuid:bd14389d-8d99-53b5-95d4-0a82dc3241be"
+        },
+        "authoredOn": "2026-03-01T08:40:00Z",
+        "requester": {
+          "display": "John Peter Demo"
+        },
+        "specimen": [
+          {
+            "reference": "urn:uuid:e6bae3c3-56d3-5625-8d91-ea35defb92c6"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "ServiceRequest?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forder%7COrd00000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e6bae3c3-56d3-5625-8d91-ea35defb92c6",
+      "resource": {
+        "resourceType": "Specimen",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/specimen",
+            "value": "Smp00000001"
+          }
+        ],
+        "accessionIdentifier": {
+          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/accession",
+          "value": "ACC-0001"
+        },
+        "status": "available",
+        "type": {
+          "text": "Sang veineux"
+        },
+        "subject": {
+          "reference": "urn:uuid:bd14389d-8d99-53b5-95d4-0a82dc3241be"
+        },
+        "request": [
+          {
+            "reference": "urn:uuid:90107688-52c9-55e0-914c-d27d371fcea2"
+          }
+        ],
+        "collection": {
+          "collectedDateTime": "2026-03-01T08:45:00Z",
+          "collector": {
+            "display": "John Peter Demo"
+          }
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Specimen?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fspecimen%7CSmp00000001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a10c9ab2-bbf3-5760-96a3-7c505e9ca870",
+      "resource": {
+        "resourceType": "Task",
+        "meta": {
+          "profile": [
+            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "secondary",
+            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+            "value": "TskA0000001"
+          }
+        ],
+        "basedOn": [
+          {
+            "reference": "urn:uuid:90107688-52c9-55e0-914c-d27d371fcea2"
+          }
+        ],
+        "status": "requested",
+        "businessStatus": {
+          "text": "sent"
+        },
+        "intent": "order",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/CodeSystem/task-code",
+              "code": "fulfill",
+              "display": "Fulfill the focal request"
+            }
+          ]
+        },
+        "focus": {
+          "reference": "urn:uuid:90107688-52c9-55e0-914c-d27d371fcea2"
+        },
+        "for": {
+          "reference": "urn:uuid:bd14389d-8d99-53b5-95d4-0a82dc3241be"
+        },
+        "authoredOn": "2026-03-01T08:00:00Z",
+        "requester": {
+          "reference": "urn:uuid:4fa58b44-f377-5312-aa29-960e7199cde0"
+        },
+        "owner": {
+          "type": "Organization",
+          "identifier": {
+            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "value": "DEMO-B"
+          },
+          "display": "lab-b"
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Task?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Ftask%7CTskA0000001"
+      }
+    }
+  ]
+}

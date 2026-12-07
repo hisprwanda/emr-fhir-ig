@@ -1,0 +1,78 @@
+{
+  "resourceType": "Task",
+  "id": "Tsk00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+    ],
+    "lastUpdated": "2026-03-02T10:30:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+      "value": "Tsk00000001"
+    },
+    {
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-clinic/task",
+      "value": "TskA0000001",
+      "use": "official"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/Ord00000001"
+    },
+    {
+      "reference": "ServiceRequest/Ord00000002"
+    }
+  ],
+  "status": "completed",
+  "intent": "order",
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/CodeSystem/task-code",
+        "code": "fulfill",
+        "display": "Fulfill the focal request"
+      }
+    ]
+  },
+  "focus": {
+    "reference": "ServiceRequest/Ord00000001"
+  },
+  "for": {
+    "reference": "Patient/Pat00000001"
+  },
+  "authoredOn": "2026-03-01T08:00:00Z",
+  "lastModified": "2026-03-02T10:30:00Z",
+  "requester": {
+    "identifier": {
+      "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+      "value": "DEMO-A"
+    },
+    "display": "Demo Facility A",
+    "type": "Organization"
+  },
+  "owner": {
+    "reference": "Organization/FacB0000001"
+  },
+  "output": [
+    {
+      "type": {
+        "text": "report"
+      },
+      "valueReference": {
+        "reference": "DiagnosticReport/Ord00000001"
+      }
+    },
+    {
+      "type": {
+        "text": "result"
+      },
+      "valueReference": {
+        "reference": "Observation/Obs00000007"
+      }
+    }
+  ]
+}

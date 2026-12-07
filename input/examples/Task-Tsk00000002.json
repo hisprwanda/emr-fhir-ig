@@ -1,0 +1,45 @@
+{
+  "resourceType": "Task",
+  "id": "Tsk00000002",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+    ],
+    "lastUpdated": "2026-03-01T08:00:01Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+      "value": "Tsk00000002"
+    },
+    {
+      "system": "https://other-ehr.test/task",
+      "value": "ext-9",
+      "use": "official"
+    }
+  ],
+  "status": "rejected",
+  "statusReason": {
+    "text": "No available lab test for Not offered here (http://loinc.org|99999-9)"
+  },
+  "intent": "order",
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/CodeSystem/task-code",
+        "code": "fulfill",
+        "display": "Fulfill the focal request"
+      }
+    ]
+  },
+  "authoredOn": "2026-03-01T08:00:00Z",
+  "lastModified": "2026-03-01T08:00:01Z",
+  "requester": {
+    "display": "Other system",
+    "type": "Organization"
+  },
+  "owner": {
+    "reference": "Organization/FacB0000001"
+  }
+}

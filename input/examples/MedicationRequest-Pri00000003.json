@@ -1,0 +1,56 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "Pri00000003",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription-item",
+      "value": "Pri00000003"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "N02BE01"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOPCM001",
+        "display": "Paracétamol"
+      }
+    ],
+    "text": "Paracétamol 500 mg"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "authoredOn": "2026-03-01T09:00:00Z",
+  "dosageInstruction": [
+    {
+      "text": "1 tablet oral, PRN",
+      "asNeededCodeableConcept": {
+        "text": "si fièvre"
+      },
+      "route": {
+        "text": "oral"
+      },
+      "doseAndRate": [
+        {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "tablet"
+          }
+        }
+      ]
+    }
+  ]
+}

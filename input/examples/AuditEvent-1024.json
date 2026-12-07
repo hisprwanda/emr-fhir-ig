@@ -1,0 +1,55 @@
+{
+  "resourceType": "AuditEvent",
+  "id": "1024",
+  "type": {
+    "system": "http://dicom.nema.org/resources/ontology/DCM",
+    "code": "110100",
+    "display": "Application Activity"
+  },
+  "subtype": [
+    {
+      "system": "http://hl7.org/fhir/restful-interaction",
+      "code": "read"
+    }
+  ],
+  "action": "R",
+  "recorded": "2026-03-02T10:00:00Z",
+  "outcome": "0",
+  "outcomeDesc": "HTTP 200",
+  "agent": [
+    {
+      "type": {
+        "text": "External system (SMART client)"
+      },
+      "who": {
+        "identifier": {
+          "system": "https://ehr.demo-hospital.test/fhir/smart-clients",
+          "value": "national-hie"
+        },
+        "display": "national-hie"
+      },
+      "requestor": true,
+      "network": {
+        "address": "192.0.2.10",
+        "type": "2"
+      }
+    }
+  ],
+  "source": {
+    "observer": {
+      "display": "HISP EHR demo-hospital"
+    }
+  },
+  "entity": [
+    {
+      "what": {
+        "reference": "Patient/Pat00000001"
+      },
+      "type": {
+        "system": "http://terminology.hl7.org/CodeSystem/audit-entity-type",
+        "code": "2",
+        "display": "System Object"
+      }
+    }
+  ]
+}

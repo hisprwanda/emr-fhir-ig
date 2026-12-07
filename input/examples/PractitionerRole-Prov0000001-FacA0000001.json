@@ -1,0 +1,31 @@
+{
+  "resourceType": "PractitionerRole",
+  "id": "Prov0000001-FacA0000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner-role"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner-role",
+      "value": "Prov0000001-FacA0000001"
+    }
+  ],
+  "active": true,
+  "practitioner": {
+    "reference": "Practitioner/Prov0000001",
+    "display": "John Peter Demo"
+  },
+  "organization": {
+    "reference": "Organization/FacA0000001",
+    "display": "Demo Health Centre"
+  },
+  "specialty": [
+    {
+      "text": "Médecine générale"
+    }
+  ]
+}

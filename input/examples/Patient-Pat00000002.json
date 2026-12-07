@@ -1,0 +1,25 @@
+{
+  "resourceType": "Patient",
+  "id": "Pat00000002",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+      "value": "Pat00000002"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "text": "Unknown"
+    }
+  ],
+  "gender": "unknown",
+  "deceasedDateTime": "2026-01-04"
+}

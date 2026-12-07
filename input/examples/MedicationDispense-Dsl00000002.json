@@ -1,0 +1,28 @@
+{
+  "resourceType": "MedicationDispense",
+  "id": "Dsl00000002",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-dispense"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/dispense-line",
+      "value": "Dsl00000002"
+    }
+  ],
+  "status": "entered-in-error",
+  "medicationCodeableConcept": {
+    "text": "Fer + acide folique"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "quantity": {
+    "value": 30
+  },
+  "whenHandedOver": "2026-03-01T10:00:00Z"
+}

@@ -1,0 +1,46 @@
+{
+  "resourceType": "Immunization",
+  "id": "Imm00000003",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-immunization"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/immunization",
+      "value": "Imm00000003"
+    }
+  ],
+  "status": "not-done",
+  "statusReason": {
+    "text": "refused"
+  },
+  "vaccineCode": {
+    "coding": [
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "J07AN01",
+        "display": "tuberculosis, live attenuated"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOBCG001",
+        "display": "Vaccin BCG"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/vaccine",
+        "code": "BCG",
+        "display": "BCG"
+      }
+    ],
+    "text": "BCG"
+  },
+  "patient": {
+    "reference": "Patient/Pat00000001"
+  },
+  "occurrenceDateTime": "2026-03-01",
+  "primarySource": true
+}

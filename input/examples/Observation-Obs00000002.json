@@ -1,0 +1,57 @@
+{
+  "resourceType": "Observation",
+  "id": "Obs00000002",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+      "value": "Obs00000002"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOMQGGYJAX296298",
+        "display": "Fréquence Cardiaque"
+      }
+    ],
+    "text": "Fréquence Cardiaque"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "encounter": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "effectiveDateTime": "2026-03-01T08:20:00Z",
+  "valueQuantity": {
+    "value": 88,
+    "unit": "bpm",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

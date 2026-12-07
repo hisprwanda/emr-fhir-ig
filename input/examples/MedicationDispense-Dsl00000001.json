@@ -1,0 +1,65 @@
+{
+  "resourceType": "MedicationDispense",
+  "id": "Dsl00000001",
+  "meta": {
+    "profile": [
+      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-dispense"
+    ],
+    "lastUpdated": "2026-03-02T09:15:00Z"
+  },
+  "identifier": [
+    {
+      "use": "secondary",
+      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/dispense-line",
+      "value": "Dsl00000001"
+    }
+  ],
+  "status": "completed",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "J01CA04",
+        "display": "amoxicillin"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+        "code": "J01CA04"
+      },
+      {
+        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "code": "DEMOAMX001",
+        "display": "Amoxicilline"
+      }
+    ],
+    "text": "Amoxicilline 500 mg"
+  },
+  "subject": {
+    "reference": "Patient/Pat00000001"
+  },
+  "context": {
+    "reference": "Encounter/Enc00000001"
+  },
+  "performer": [
+    {
+      "actor": {
+        "reference": "Practitioner/Prov0000002",
+        "display": "Beth Sample"
+      }
+    }
+  ],
+  "authorizingPrescription": [
+    {
+      "reference": "MedicationRequest/Pri00000001"
+    }
+  ],
+  "quantity": {
+    "value": 10
+  },
+  "whenHandedOver": "2026-03-01T10:00:00Z",
+  "dosageInstruction": [
+    {
+      "text": "1 comprimé matin et soir"
+    }
+  ]
+}
