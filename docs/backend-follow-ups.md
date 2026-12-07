@@ -89,3 +89,19 @@ repositories should use the same version (see plan.md, D5).
 
 Comments that use the old brand name (listed in naming-proposal.md, "Comments
 only"). No output change. Low priority.
+
+## F11. Align the served CapabilityStatement with the IG
+
+The IG's CapabilityStatement (`input/capabilities/CapabilityStatement-hisp-ehr-server.json`,
+made by `scripts/make-capability.mjs`) has the same resources, interactions,
+search parameters and operation as the backend's `/metadata`. Differences the
+backend should take over (`libs/fhir/src/mappers/capabilityStatement.ts`,
+`apps/fhir/src/services/capability.ts`):
+
+- `instantiates` = `https://fhir.hisprwanda.org/ehr/CapabilityStatement/hisp-ehr-server`
+  (the served one is `kind = instance`; the IG one is `kind = capability`).
+- `software.name` "HISP EHR" (see F1).
+- `rest.documentation`, `rest.security.description` and the
+  `$everything` operation documentation.
+- The transaction documentation link to `{canonical}/lab-referral.html` (F2).
+- `_lastUpdated` for every type (F6).
