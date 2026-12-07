@@ -1,0 +1,79 @@
+# Builds the IG on every pull request and on main: SUSHI, the IG Publisher,
+# and the example validation. Fails on any SUSHI error, any QA error or any
+# example error. The QA report is uploaded as an artifact.
+name: Build IG
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read pinned versions
+        run: cat scripts/versions.env >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install Jekyll
+        run: gem install jekyll --no-document
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.fhir/packages
+            input-cache/publisher.jar
+            input-cache/validator_cli.jar
+          key: ig-${{ hashFiles('scripts/versions.env', 'sushi-config.yaml') }}
+
+      - run: npm ci
+
+      - name: Build (SUSHI + IG Publisher)
+        env:
+          IG_TRUST_TEMPLATE: '1'
+        run: scripts/_genonce.sh
+
+      - name: Check QA
+        run: scripts/check-qa.sh
+
+      - name: Validate examples
+        run: scripts/validate-examples.sh
+
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-report
+          path: |
+            output/qa.html
+            output/qa.json
+            output/qa.txt
+          if-no-files-found: ignore
+
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ig-site
+          path: output/
+          if-no-files-found: ignore
