@@ -1,0 +1,13 @@
+# IG Publisher and SUSHI output
+output/
+temp/
+template/
+fsh-generated/
+input-cache/
+# Node
+node_modules/
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/

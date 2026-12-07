@@ -1,0 +1,17 @@
+{
+  "name": "hisp-ehr-fhir-ig",
+  "private": true,
+  "description": "HISP EHR FHIR R4 Implementation Guide",
+  "scripts": {
+    "sushi": "sushi build .",
+    "build": "make build",
+    "validate-examples": "make validate-examples",
+    "clean": "make clean"
+  },
+  "devDependencies": {
+    "fsh-sushi": "3.21.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

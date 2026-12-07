@@ -1,0 +1,37 @@
+# HISP EHR FHIR Implementation Guide.
+# The canonical base and the package id are set here and nowhere else in this
+# repository. They are provisional development names (docs/naming-proposal.md):
+# decide the final names before FHIR goes live.
+id: org.hisprwanda.fhir.ehr
+canonical: https://fhir.hisprwanda.org/ehr
+name: HispEhrImplementationGuide
+title: HISP EHR FHIR Implementation Guide
+description: The FHIR R4 API of HISP EHR, the open-source electronic health record of HISP Rwanda.
+status: draft
+version: 0.1.0
+fhirVersion: 4.0.1
+copyrightYear: 2026+
+releaseLabel: ci-build
+license: CC-BY-4.0
+jurisdiction: http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+publisher:
+  name: HISP Rwanda
+  url: https://www.hisprwanda.org
+
+dependencies:
+  hl7.terminology.r4: 7.5.0
+
+parameters:
+  show-inherited-invariants: false
+  apply-jurisdiction: true
+  apply-publisher: true
+  apply-version: true
+  apply-copyright: true
+
+pages:
+  index.md:
+    title: Home
+
+menu:
+  Home: index.html
+  Artifacts: artifacts.html
