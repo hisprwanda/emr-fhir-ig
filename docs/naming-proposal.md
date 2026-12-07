@@ -1,7 +1,9 @@
-# Naming proposal (Phase 0)
+# Naming (Phase 0)
 
-**Status: waiting for your decision.** No IG content is written until you
-confirm these names.
+**Status: confirmed for development, provisional (2026-12-07).** The IG and
+the backend use these names while both are in development. They will be
+reviewed and may change **before FHIR goes live anywhere**. After real data is
+sent to another system they can never change (see "Before go-live" below).
 
 ## Why this matters
 
@@ -23,12 +25,12 @@ countries under several brand names, so the names must be neutral.
 - A name that is part of a URL uses lower case and hyphens.
 - A computable `name` (used by tools and code generators) uses PascalCase.
 
-## Proposal
+## Names
 
-| What | Proposed | Alternatives |
+| What | Confirmed (provisional) | Other options considered |
 |---|---|---|
-| Canonical base | **`https://fhir.hisp.tech/ehr`** | `https://hisp.tech/fhir/ehr`; `https://ehr.fhir.hisp.tech` |
-| Package id | **`tech.hisp.fhir.ehr`** (the canonical, reversed) | `tech.hisp.ehr` |
+| Canonical base | **`https://fhir.hisprwanda.org/ehr`** | `https://fhir.hisp.tech/ehr`; `https://fhir.hisprwanda.org` (no product path) |
+| Package id | **`org.hisprwanda.fhir.ehr`** (the canonical, reversed) | `tech.hisp.fhir.ehr` |
 | IG id (`sushi-config.yaml` `id`) | same as the package id | |
 | IG name | `HispEhrImplementationGuide` | |
 | IG title | `HISP EHR FHIR Implementation Guide` | |
@@ -41,20 +43,30 @@ countries under several brand names, so the names must be neutral.
 | Extension id | `condition-case-status` (today `case-status`) | keep `case-status` |
 | Identifier system paths | keep the `/sid/...` paths under the new base | |
 
-### Why `https://fhir.hisp.tech/ehr`
+### Why `https://fhir.hisprwanda.org/ehr`
 
-- `hisp.tech` is the domain the backend already uses (under a client
-  subdomain). It resolves today. **Please confirm that HISP owns it and can add
-  a `fhir` subdomain.**
-- `fhir.hisp.tech` is a namespace for HISP's FHIR work. It does not name a
-  server: the EHR's API runs at each deployment's own address.
-- `/ehr` names the product. Another HISP product could later use
-  `https://fhir.hisp.tech/<other>` without a clash.
-- `hisprwanda.org` is not proposed: it names one country.
-- Hosting note: the IG will later be published at
-  `https://fhir.hisp.tech/ehr/`. With GitHub Pages this means a site for
-  `fhir.hisp.tech` with the IG in the `ehr/` folder. That is Phase 7 work and
-  does not need a decision now.
+- HISP Rwanda owns `hisprwanda.org` and already runs the EHR
+  (`emr.hisprwanda.org`) and its documentation (`docs.emr.hisprwanda.org`)
+  there.
+- The IG will be published at the same address as its canonical base, so a
+  profile URL opens the profile's page.
+- "HISP Rwanda" is the publisher name, not a country scope. The home page and
+  the identifiers page must say clearly that the IG is the same in every
+  country.
+- `fhir.hisprwanda.org` is a namespace for HISP Rwanda's FHIR work. It does
+  not name a server: the EHR's API runs at each deployment's own address.
+- `/ehr` names the product. Another product could later use
+  `https://fhir.hisprwanda.org/<other>` without a clash.
+- Hosting note: the IG will be published at `https://fhir.hisprwanda.org/ehr/`
+  (the site for `fhir.hisprwanda.org`, with the IG in its `ehr/` folder).
+  Phase 7 work.
+
+### Before go-live
+
+These names are provisional. Before the backend sends data to any other
+system, decide the final names. If they differ, rename in this IG and in the
+backend in one go (backend follow-up F1). After go-live the names are
+permanent.
 
 ### Why prefixed profile ids
 
@@ -73,13 +85,13 @@ a country's profiles. The cost is a slightly longer URL.
 
 ## Old → new
 
-`OLD` = `https://fhir.eseni.hisp.tech`, `NEW` = `https://fhir.hisp.tech/ehr`.
+`OLD` = `https://fhir.eseni.hisp.tech`, `NEW` = `https://fhir.hisprwanda.org/ehr`.
 
 ### Package and IG
 
 | Old | New |
 |---|---|
-| package / IG id `tech.hisp.eseni.fhir` | `tech.hisp.fhir.ehr` |
+| package / IG id `tech.hisp.eseni.fhir` | `org.hisprwanda.fhir.ehr` |
 | IG name `EseniFhir` | `HispEhrImplementationGuide` |
 | IG title `eSENI EMR FHIR Implementation Guide` | `HISP EHR FHIR Implementation Guide` |
 | canonical `OLD` | `NEW` |
@@ -155,7 +167,7 @@ is a choice for Phase 2: keep `valueCode` and bind it to a ValueSet, or move to
 | EseniDeploymentIdentifiers | HispEhrDeploymentIdentifiers | `OLD/sid/deployment` | `NEW/sid/deployment` |
 
 Deployment-scoped systems become
-`https://fhir.hisp.tech/ehr/sid/deployment/{deploymentId}/{kind}`.
+`https://fhir.hisprwanda.org/ehr/sid/deployment/{deploymentId}/{kind}`.
 
 ### Other names in backend output
 

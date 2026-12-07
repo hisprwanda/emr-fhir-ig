@@ -8,7 +8,10 @@ Status: **open** unless marked otherwise.
 
 ## F1. Rename to the confirmed names (before FHIR goes live anywhere)
 
-Waits for your decision on [naming-proposal.md](naming-proposal.md). The
+Names confirmed for development (provisional): canonical base
+`https://fhir.hisprwanda.org/ehr`, package id `org.hisprwanda.fhir.ehr`. They
+may change once more before go-live; if so, the backend renames again in one
+go. See [naming-proposal.md](naming-proposal.md). The
 file-by-file list is in its section "Backend files that must change". In
 short:
 

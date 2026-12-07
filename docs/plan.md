@@ -1,7 +1,7 @@
 # Plan
 
 How this repository will be built, phase by phase. Names in this file use the
-**proposed** names from [naming-proposal.md](naming-proposal.md); they change
+provisional names from [naming-proposal.md](naming-proposal.md); they change
 if you choose other names.
 
 ## Repository layout (from Phase 1)
@@ -125,8 +125,9 @@ each phase branches from `main`. Conventional Commits
 
 ## Decisions for you
 
-- **D1. Names.** Confirm or change [naming-proposal.md](naming-proposal.md),
-  and confirm HISP owns `hisp.tech`.
+- **D1. Names.** Decided for development (provisional):
+  `https://fhir.hisprwanda.org/ehr`, `org.hisprwanda.fhir.ehr`. Final names
+  before go-live ([naming-proposal.md](naming-proposal.md)).
 - **D2. Profile ids with a prefix** (`hisp-ehr-patient`) or without (`patient`).
 - **D3. Two Task profiles or one.** The Task facility A sends and the Task
   facility B serves have different shapes (inventory section 2, Task). Two

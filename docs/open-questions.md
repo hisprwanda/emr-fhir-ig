@@ -8,9 +8,10 @@ Status: **open** unless marked otherwise.
 
 ## Naming
 
-**Q1. Who owns `hisp.tech`?** The proposed canonical base is
-`https://fhir.hisp.tech/ehr` (naming-proposal.md). `hisp.tech` resolves today.
-Please confirm HISP owns it and can add the `fhir` subdomain.
+**Q1. Canonical base. Answered (provisional), 2026-12-07.** Use
+`https://fhir.hisprwanda.org/ehr` and package id `org.hisprwanda.fhir.ehr`
+during development. The final names are decided before go-live
+(naming-proposal.md, "Before go-live").
 
 **Q2. Token endpoint path.** The brief says `/token`. The code serves
 `POST {FHIR base}/auth/token`
