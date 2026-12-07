@@ -1,0 +1,4 @@
+== Suppressed Messages ==
+
+# Messages listed here are hidden from the QA report. Each one needs a reason.
+# Known warnings are explained in docs/known-warnings.md.
