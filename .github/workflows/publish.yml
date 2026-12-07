@@ -1,0 +1,106 @@
+# Publishes the IG to GitHub Pages:
+#   - every push to main: the current build (the "CI build");
+#   - every tag vX.Y.Z: the same, and a GitHub release with the FHIR package.
+# The site is served at the custom domain in input/CNAME, under /ehr/
+# (see RELEASING.md).
+name: Publish IG
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read pinned versions
+        run: cat scripts/versions.env >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: ${{ env.RUBY_VERSION }}
+
+      - name: Install Jekyll
+        run: gem install jekyll -v "$JEKYLL_VERSION" --no-document
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.fhir/packages
+            input-cache/publisher.jar
+            input-cache/validator_cli.jar
+          key: ig-${{ hashFiles('scripts/versions.env', 'sushi-config.yaml') }}
+
+      - run: npm ci
+
+      - name: Check the tag matches the IG version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(grep -E '^version:' sushi-config.yaml | awk '{print $2}')
+          test "v$version" = "$GITHUB_REF_NAME" || { echo "Tag $GITHUB_REF_NAME but sushi-config.yaml version $version"; exit 1; }
+
+      - name: Build (SUSHI + IG Publisher)
+        env:
+          IG_TRUST_TEMPLATE: '1'
+        run: scripts/_genonce.sh
+
+      - name: Check QA
+        run: scripts/check-qa.sh
+
+      - name: Validate examples
+        run: scripts/validate-examples.sh
+
+      # The canonical URL is https://fhir.hisprwanda.org/ehr, so the guide is
+      # served under /ehr/. The root only redirects to it.
+      - name: Lay out the site
+        run: |
+          mkdir -p site/ehr
+          cp -r output/. site/ehr/
+          cp input/CNAME site/CNAME
+          printf '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=ehr/"><a href="ehr/">HISP EHR FHIR Implementation Guide</a>\n' > site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+
+      - name: Release the package
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" output/package.tgz \
+            --title "$GITHUB_REF_NAME" --notes "See changes.html in the published guide."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
