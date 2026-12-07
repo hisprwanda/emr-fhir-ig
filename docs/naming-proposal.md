@@ -136,7 +136,7 @@ become the ids (`'hisp-ehr-patient'`, ...).
 The two new CodeSystems need a backend change to send a system with the codes
 (today the extension sends `valueCode` only; a `code` has no system, so this
 is a choice for Phase 2: keep `valueCode` and bind it to a ValueSet, or move to
-`valueCoding`). See open question Q12.
+`valueCoding`). See open question Q13.
 
 ### ValueSets
 

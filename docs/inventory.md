@@ -98,9 +98,12 @@ From `apps/fhir/src/services/searchParams.ts` and `search.ts`:
 - **`_include`, `_revinclude`, `_sort`, `_summary`, `_elements` are not
   supported.** A search for them is a 400 (or ignored when lenient).
   `search.ts:96` can add `include` entries, but no handler fills them today.
-- `_lastUpdated` is accepted on every type by the parser
-  (`searchParams.ts:50`), but it is only listed for some types in the
-  CapabilityStatement. See [open-questions.md](open-questions.md) Q7.
+- `_lastUpdated` works on every type served by a query
+  (`searchParams.ts:50`, `apps/fhir/src/queries/baseQuery.ts:118`), but the
+  CapabilityStatement lists it only for some types. See
+  [open-questions.md](open-questions.md) Q7.
+- Results are sorted by last update, newest first
+  (`apps/fhir/src/queries/baseQuery.ts:90`). There is no `_sort`.
 - Content: JSON only. `_format` must be `json`, `application/fhir+json` or
   `application/json`; other `Accept` values get 406; non-JSON bodies get 415
   (form bodies only for `_search` and the token endpoint)
@@ -247,7 +250,7 @@ A visit is Encounter `visit-{uid}`; an encounter inside it is Encounter `{uid}`.
 | partOf | never | always (the visit) |
 
 Only `finished` and `in-progress` are used. A cancelled visit is not handled
-separately; see [open-questions.md](open-questions.md) Q11.
+separately; see [open-questions.md](open-questions.md) Q12.
 
 ### Condition (`mappers/condition.ts`)
 
@@ -746,7 +749,7 @@ use the profile name as id.
 |---|---|---|
 | G1 | all profiles | No `MustSupport` anywhere. No identifier slices. No `meta.profile` rule. |
 | G2 | `profiles/EseniPractitionerRole.fsh:8-9` | No `identifier 1..*`, but the mapper always sends one. |
-| G3 | `profiles/EseniOrganization.fsh:8` | `identifier 2..*` holds only if `health_facility.code` is never empty (Q10). |
+| G3 | `profiles/EseniOrganization.fsh:8` | `identifier 2..*` holds only if `health_facility.code` is never empty (Q11). |
 | G4 | `profiles/EseniCondition.fsh:11` | Binding to `EseniConditionCodes` (ICD-11 + local). Mapped codes from other systems (for example SNOMED) are allowed by `extensible`, but this is not written down. |
 | G5 | `profiles/EseniCondition.fsh:23-33` | Extension `case-status` has no CodeSystem or ValueSet for its codes. Its id/URL `case-status` is generic. |
 | G6 | `profiles/EseniCondition.fsh:14-21` | ValueSet id `eseni-condition-codes` carries the brand name. |
