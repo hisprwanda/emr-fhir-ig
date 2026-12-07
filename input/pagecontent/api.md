@@ -57,7 +57,7 @@ are standard FHIR search parameters. Every search also supports `_id`,
 | Token | `system|code`, `|code` or `code`. A `code` search without a system also matches the local concept code. |
 | Reference | `id`, `Type/id`, or an absolute URL. |
 | Date | Prefixes `eq`, `ne`, `ge`, `le`, `gt`, `lt`. The precision of the value sets the range: `date=2026-03` is the whole month. |
-| String | Starts-with match by default; modifiers `:exact` and `:contains`. |
+| String | Case-insensitive starts-with by default (accents count); modifiers `:exact` (exact, case-sensitive) and `:contains`. |
 | Other modifiers | Not supported. |
 | `_lastUpdated` | Works on every type except Task. The CapabilityStatement lists it only for the clinical types (the backend will list it everywhere). |
 | Order | Newest first, by last update. `_sort` is not supported. |

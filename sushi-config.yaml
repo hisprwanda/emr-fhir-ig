@@ -31,13 +31,53 @@ parameters:
 pages:
   index.md:
     title: Home
+  overview.md:
+    title: Overview
+  identifiers.md:
+    title: Identifiers
+  terminology.md:
+    title: Terminology
+  profiles.md:
+    title: Profiles
   api.md:
     title: API
   security.md:
     title: Security
+  push.md:
+    title: Push exchange
+  lab-referral.md:
+    title: Lab referral
+  client-registry.md:
+    title: Client registry
+  conformance.md:
+    title: Conformance expectations
+  country-adaptation.md:
+    title: Country adaptation
+  glossary.md:
+    title: Glossary
+  changes.md:
+    title: Change log
+  downloads.md:
+    title: Downloads
 
 menu:
   Home: index.html
-  API: api.html
-  Security: security.html
+  Overview: overview.html
+  Basics:
+    Identifiers: identifiers.html
+    Terminology: terminology.html
+    Profiles: profiles.html
+  API:
+    Reading and searching: api.html
+    Security: security.html
+  Workflows:
+    Push exchange: push.html
+    Lab referral: lab-referral.html
+    Client registry: client-registry.html
+  Conformance: conformance.html
+  Country adaptation: country-adaptation.html
   Artifacts: artifacts.html
+  Support:
+    Glossary: glossary.html
+    Change log: changes.html
+    Downloads: downloads.html
