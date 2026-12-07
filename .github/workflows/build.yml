@@ -35,10 +35,10 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3'
+          ruby-version: ${{ env.RUBY_VERSION }}
 
       - name: Install Jekyll
-        run: gem install jekyll --no-document
+        run: gem install jekyll -v "$JEKYLL_VERSION" --no-document
 
       - uses: actions/cache@v4
         with:
