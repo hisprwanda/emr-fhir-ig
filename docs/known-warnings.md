@@ -11,10 +11,18 @@ The build must have 0 errors (SUSHI, IG Publisher QA, and
 | All observations should have a performer | Observation examples without a performer | The EHR has no performer for these observations; this is a best-practice hint only. |
 | No code provided from `ParticipationRoleType` | `AuditEvent.agent.type` | The EHR describes the agent in text only. AuditEvent has no profile in this guide. |
 | Multiple potential matches for a code system URL | definitions | Several packages carry the same HL7 code system; the validator picks one. |
+| No definition could be found for URL value `.../sid/deployment/{deploymentId}/{kind}` | IG Publisher QA, every source identifier | These systems are made per deployment, so no resource can define each one. The pattern is described by the NamingSystem `deployment-identifiers`. |
+| Unable to find `ImplementationGuide.definition.resource.description` | IG Publisher QA, examples | The examples have no one-line description yet. To do: add them in `sushi-config.yaml` (`resources`). |
+| `searchform.html`: the html source is not well formed | IG Publisher QA | Comes from the template's search page, not from this guide. |
 
-The full IG Publisher QA report (`output/qa.html`) has not been reviewed yet
-on a local machine: the build needs the template to be trusted once (see
-README). CI trusts it with `IG_TRUST_TEMPLATE=1`.
+Last full build (IG Publisher 3.0.9): 0 errors, 256 warnings, 127 hints,
+0 broken links. The report is `output/qa.html`.
+
+The Publisher also prints a notice that `fhir.base.template` "is no longer
+considered secure", pointing to the HL7 security notice of March 2026. That
+notice is about installing FHIR packages with the plain npm client; this
+build gets the template from the FHIR package server and never installs it
+with npm. `1.0.0` is the latest version of the template.
 
 The old brand name appears only in `scripts/import-fixtures.mjs`, which
 replaces it in the backend's test fixtures. That code can go once the backend
