@@ -117,6 +117,34 @@ function searchset(id, matches, includes, selfUrl, extra = {}) {
 
 console.log('Writing:');
 
+// 0. Resources the imported fixtures refer to but that have no fixture of
+// their own. Each is a copy of a similar example with a new id.
+function derive(type, fromId, newId, change) {
+  const r = load(type, fromId);
+  r.id = newId;
+  r.identifier[0].value = newId.replace(/^visit-/, '');
+  change(r);
+  save(r);
+}
+derive('Encounter', 'visit-Vis00000001', 'visit-Vis00000002', (r) => {
+  r.status = 'in-progress';
+  r.class = { system: 'http://terminology.hl7.org/CodeSystem/v3-ActCode', code: 'AMB', display: 'ambulatory' };
+  r.type = [{ text: 'Consultation' }];
+  r.period = { start: '2026-03-01T08:00:00Z' };
+  delete r.diagnosis;
+  delete r.hospitalization;
+  delete r.location;
+});
+derive('Condition', 'Dia00000001', 'Dia00000002', (r) => {
+  r.code = load('Condition', 'Dia00000003').code;
+});
+derive('ServiceRequest', 'Ord00000003', 'Ord00000002', (r) => {
+  r.status = 'active';
+});
+derive('ServiceRequest', 'Ord00000001', 'Ord00000004', (r) => {
+  r.requisition.value = 'REQ-2026-0002';
+});
+
 // 1. Search: Patient by national id.
 const patient = load('Patient', 'Pat00000001');
 const nid = patient.identifier.find((i) => i.use === 'official');
@@ -127,8 +155,10 @@ save(searchset('search-patient', [patient], [], `${BASE}/Patient?${q}`));
 // first), then referenced Organizations, Locations, Practitioners (include).
 const chart = [
   load('Encounter', 'visit-Vis00000001'),
+  load('Encounter', 'visit-Vis00000002'),
   load('Encounter', 'Enc00000001'),
   load('Condition', 'Dia00000001'),
+  load('Condition', 'Dia00000002'),
   load('AllergyIntolerance', 'All00000001'),
   load('Observation', 'Obs00000002'),
   load('Observation', 'Obs00000007'),
