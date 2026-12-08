@@ -1,5 +1,5 @@
 # Simple commands for the IG. Tool versions: scripts/versions.env.
-.PHONY: build build-offline sushi validate-examples qa clean install
+.PHONY: dev build build-offline sushi validate-examples qa clean install
 
 install:
 	npm ci
@@ -15,6 +15,10 @@ build:
 build-offline:
 	scripts/_genonce.sh -tx n/a
 	scripts/check-qa.sh
+
+# Watch mode: rebuilds on every save and serves the site (DEV_PORT, default 8090).
+dev:
+	scripts/dev.sh
 
 validate-examples: sushi
 	scripts/validate-examples.sh

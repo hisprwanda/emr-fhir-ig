@@ -2,6 +2,17 @@
 
 The same rules as the other HISP EHR repositories.
 
+## Working on the IG
+
+Run `make dev` while you edit. It builds the IG once (a few minutes), then
+watches your files: save a page, an example or an FSH file, and the site at
+http://localhost:8090 is rebuilt in about a minute (refresh the browser).
+Another port: `DEV_PORT=9000 make dev`. Stop it with Ctrl+C.
+
+Dev mode uses the IG Publisher's fast mode, which is new and checks less. Run
+`make build` (the full build and QA) before you open a pull request. Don't run
+`make build` while `make dev` is running: they use the same build folder.
+
 ## Branches
 
 `main` is the only long-lived branch. Branch from the latest `main`:
