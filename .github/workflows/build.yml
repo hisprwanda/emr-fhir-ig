@@ -3,10 +3,12 @@
 # example error. The QA report is uploaded as an artifact.
 name: Build IG
 
+# Automatic runs are disabled until the repository is set up. To enable them,
+# uncomment the triggers below. Until then it only runs by hand (Actions tab).
 on:
-  pull_request:
-  push:
-    branches: [main]
+  # pull_request:
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -21,7 +23,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Read pinned versions
-        run: cat scripts/versions.env >> "$GITHUB_ENV"
+        # Only the NAME=value lines: GITHUB_ENV does not accept comments.
+        run: grep -E '^[A-Z_][A-Z0-9_]*=' scripts/versions.env >> "$GITHUB_ENV"
 
       - uses: actions/setup-node@v4
         with:

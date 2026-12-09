@@ -1,6 +1,6 @@
 ### About this guide
 
-**HISP EHR** is an open-source electronic health record (EHR) made by
+**HISP EHR** is an electronic health record (EHR) made by
 [HISP Rwanda](https://www.hisprwanda.org). Hospitals and health centres in
 several countries use it. Its backend serves a **FHIR R4 API** and exchanges
 data with other FHIR servers.
