@@ -1,7 +1,7 @@
 # HISP EHR FHIR Implementation Guide
 
 This repository builds the **HISP EHR FHIR R4 Implementation Guide** (IG).
-HISP EHR is the open-source electronic health record of HISP Rwanda. Its
+HISP EHR is the electronic health record of HISP Rwanda. Its
 backend serves a FHIR R4 API and exchanges data with other FHIR servers. This
 IG is the public contract for that API: what the EHR sends, what it accepts,
 which codes and identifiers it uses, and how other systems talk to it.

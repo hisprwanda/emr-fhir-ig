@@ -6,7 +6,7 @@ id: org.hisprwanda.fhir.ehr
 canonical: https://fhir.hisprwanda.org/ehr
 name: HispEhrImplementationGuide
 title: HISP EHR FHIR Implementation Guide
-description: The FHIR R4 API of HISP EHR, the open-source electronic health record of HISP Rwanda.
+description: The FHIR R4 API of HISP EHR, the electronic health record of HISP Rwanda.
 status: draft
 version: 0.1.0
 fhirVersion: 4.0.1
