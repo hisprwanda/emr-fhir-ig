@@ -8,15 +8,17 @@
 #
 # The Publisher runs in its fast watch mode (-rapido -watch): it rebuilds
 # only what changed, and runs SUSHI itself when an FSH file changes.
-# - When the folder path has a space, the sources are copied to IG_BUILD_DIR
-#   (as in _genonce.sh) and every change is copied there too.
+# - When the folder path has a space, or node_modules/ is present, the sources
+#   are copied to IG_BUILD_DIR (as in _genonce.sh) and every change is copied
+#   there too.
 # Stop with Ctrl+C. Dev mode checks less than `make build`: run that before a
 # pull request.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 ROOT="$PWD"
 PORT="${DEV_PORT:-8090}"
-if [[ "$ROOT" == *" "* ]]; then
+export PATH="$ROOT/node_modules/.bin:$PATH"
+if [[ "$ROOT" == *" "* || -d node_modules ]]; then
   BUILD="${IG_BUILD_DIR:-${TMPDIR:-/tmp}/hisp-ehr-ig-build}"
   [[ "$BUILD" != *" "* ]] || { echo "IG_BUILD_DIR must not contain a space" >&2; exit 1; }
 else
