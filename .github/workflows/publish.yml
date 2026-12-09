@@ -5,10 +5,13 @@
 # (see RELEASING.md).
 name: Publish IG
 
+# Automatic runs are disabled until GitHub Pages and the domain are set up
+# (RELEASING.md). To enable them, uncomment the triggers below. Until then it
+# only runs by hand (Actions tab).
 on:
-  push:
-    branches: [main]
-    tags: ['v*.*.*']
+  # push:
+  #   branches: [main]
+  #   tags: ['v*.*.*']
   workflow_dispatch:
 
 permissions:

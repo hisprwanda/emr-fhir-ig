@@ -3,10 +3,12 @@
 # example error. The QA report is uploaded as an artifact.
 name: Build IG
 
+# Automatic runs are disabled until the repository is set up. To enable them,
+# uncomment the triggers below. Until then it only runs by hand (Actions tab).
 on:
-  pull_request:
-  push:
-    branches: [main]
+  # pull_request:
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 
 concurrency:
