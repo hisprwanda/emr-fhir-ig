@@ -2,7 +2,7 @@
   "resourceType": "Encounter",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-encounter"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
@@ -26,7 +26,7 @@
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/visit",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/visit",
       "value": "Vis00000002"
     }
   ],

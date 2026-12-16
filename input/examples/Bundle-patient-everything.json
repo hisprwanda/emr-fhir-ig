@@ -17,19 +17,19 @@
         "id": "Pat00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-patient"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/patient",
             "value": "Pat00000001"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-id",
             "value": "NID-0001",
             "type": {
               "coding": [
@@ -43,7 +43,7 @@
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/mrn",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/mrn",
             "value": "MRN-55",
             "type": {
               "coding": [
@@ -102,7 +102,7 @@
         "resourceType": "Encounter",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-encounter"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
@@ -127,7 +127,7 @@
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/visit",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/visit",
             "value": "Vis00000001"
           }
         ],
@@ -166,7 +166,7 @@
         "resourceType": "Encounter",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-encounter"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
@@ -190,7 +190,7 @@
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/visit",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/visit",
             "value": "Vis00000002"
           }
         ],
@@ -210,7 +210,7 @@
         "resourceType": "Encounter",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-encounter"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
@@ -234,7 +234,7 @@
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/encounter",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/encounter",
             "value": "Enc00000001"
           }
         ],
@@ -274,13 +274,13 @@
         "id": "Dia00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-condition"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "extension": [
           {
-            "url": "https://fhir.hisprwanda.org/ehr/StructureDefinition/condition-case-status",
+            "url": "https://fhir.hisp.tech/ehr/StructureDefinition/condition-case-status",
             "extension": [
               {
                 "url": "caseStatus",
@@ -296,7 +296,7 @@
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/condition",
             "value": "Dia00000001"
           }
         ],
@@ -337,7 +337,7 @@
               "display": "Malaria, unspecified"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOMAL001",
               "display": "Paludisme"
             }
@@ -364,13 +364,13 @@
         "id": "Dia00000002",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-condition"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "extension": [
           {
-            "url": "https://fhir.hisprwanda.org/ehr/StructureDefinition/condition-case-status",
+            "url": "https://fhir.hisp.tech/ehr/StructureDefinition/condition-case-status",
             "extension": [
               {
                 "url": "caseStatus",
@@ -386,7 +386,7 @@
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/condition",
             "value": "Dia00000002"
           }
         ],
@@ -422,7 +422,7 @@
         "code": {
           "coding": [
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOTYP001",
               "display": "Fièvre typhoïde"
             }
@@ -449,14 +449,14 @@
         "id": "All00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-allergy-intolerance"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-allergy-intolerance"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/allergy",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/allergy",
             "value": "All00000001"
           }
         ],
@@ -490,7 +490,7 @@
               "display": "Benzylpenicillin"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOPEN001",
               "display": "Pénicilline"
             }
@@ -529,14 +529,14 @@
         "id": "Obs00000002",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-observation"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/observation",
             "value": "Obs00000002"
           }
         ],
@@ -560,7 +560,7 @@
               "display": "Heart rate"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOMQGGYJAX296298",
               "display": "Fréquence Cardiaque"
             }
@@ -592,14 +592,14 @@
         "id": "Obs00000007",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-observation"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/observation",
             "value": "Obs00000007"
           }
         ],
@@ -628,7 +628,7 @@
               "display": "Glucose [Mass/volume] in Serum or Plasma"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOGLU001",
               "display": "Glycémie"
             }
@@ -690,19 +690,19 @@
         "id": "Ord00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-service-request"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/order",
             "value": "Ord00000001"
           }
         ],
         "requisition": {
-          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/requisition",
+          "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/requisition",
           "value": "REQ-2026-0001"
         },
         "status": "active",
@@ -726,7 +726,7 @@
               "display": "Glucose [Mass/volume] in Serum or Plasma"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOGLU001",
               "display": "Glycémie"
             }
@@ -761,19 +761,19 @@
         "id": "Smp00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-specimen"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/specimen",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/specimen",
             "value": "Smp00000001"
           }
         ],
         "accessionIdentifier": {
-          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/accession",
+          "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/accession",
           "value": "ACC-0001"
         },
         "status": "available",
@@ -807,14 +807,14 @@
         "id": "Ord00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-diagnostic-report"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-diagnostic-report"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/lab-report",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/lab-report",
             "value": "Ord00000001"
           }
         ],
@@ -843,7 +843,7 @@
               "display": "Glucose [Mass/volume] in Serum or Plasma"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOGLU001",
               "display": "Glycémie"
             }
@@ -879,14 +879,14 @@
         "id": "Pri00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-medication-request"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription-item",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/prescription-item",
             "value": "Pri00000001"
           }
         ],
@@ -901,11 +901,11 @@
               "display": "amoxicillin"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/who-eml",
               "code": "J01CA04"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOAMX001",
               "display": "Amoxicilline"
             }
@@ -929,7 +929,7 @@
           }
         ],
         "groupIdentifier": {
-          "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription",
+          "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/prescription",
           "value": "RX-0001"
         },
         "dosageInstruction": [
@@ -985,14 +985,14 @@
         "id": "Dsl00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-dispense"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-medication-dispense"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/dispense-line",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/dispense-line",
             "value": "Dsl00000001"
           }
         ],
@@ -1005,11 +1005,11 @@
               "display": "amoxicillin"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/who-eml",
               "code": "J01CA04"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOAMX001",
               "display": "Amoxicilline"
             }
@@ -1056,14 +1056,14 @@
         "id": "Imm00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-immunization"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-immunization"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/immunization",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/immunization",
             "value": "Imm00000001"
           }
         ],
@@ -1076,12 +1076,12 @@
               "display": "tuberculosis, live attenuated"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
               "code": "DEMOBCG001",
               "display": "Vaccin BCG"
             },
             {
-              "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/vaccine",
+              "system": "https://fhir.hisp.tech/ehr/CodeSystem/vaccine",
               "code": "BCG",
               "display": "BCG"
             }
@@ -1148,14 +1148,14 @@
         "id": "FacA0000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/facility",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/facility",
             "value": "FacA0000001"
           }
         ],
@@ -1193,14 +1193,14 @@
         "id": "dep-Dep00000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/department",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/department",
             "value": "Dep00000001"
           }
         ],
@@ -1224,24 +1224,24 @@
         "id": "FacA0000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-organization"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/organization",
             "value": "FacA0000001"
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "system": "https://fhir.hisp.tech/ehr/sid/facility-code",
             "value": "DHC-01"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
             "value": "NF-0001"
           }
         ],
@@ -1276,14 +1276,14 @@
         "id": "Prov0000001",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner"
           ],
           "lastUpdated": "2026-03-02T09:15:00Z"
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/practitioner",
             "value": "Prov0000001"
           },
           {
@@ -1297,7 +1297,7 @@
               ],
               "text": "Licence"
             },
-            "system": "https://fhir.hisprwanda.org/ehr/sid/practitioner-licence",
+            "system": "https://fhir.hisp.tech/ehr/sid/practitioner-licence",
             "value": "LIC-123",
             "period": {
               "end": "2027-12-31"

@@ -1,9 +1,9 @@
 # HISP EHR FHIR Implementation Guide.
 # The canonical base and the package id are set here and nowhere else in this
-# repository. They are provisional development names (docs/naming-proposal.md):
-# decide the final names before FHIR goes live.
-id: org.hisprwanda.fhir.ehr
-canonical: https://fhir.hisprwanda.org/ehr
+# repository. They are the agreed names (docs/naming-proposal.md) and must
+# not change once FHIR is live.
+id: tech.hisp.fhir.ehr
+canonical: https://fhir.hisp.tech/ehr
 name: HispEhrImplementationGuide
 title: HISP EHR FHIR Implementation Guide
 description: The FHIR R4 API of HISP EHR, the electronic health record of HISP Rwanda.

@@ -3,19 +3,19 @@
   "id": "Smp00000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-specimen"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/specimen",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/specimen",
       "value": "Smp00000001"
     }
   ],
   "accessionIdentifier": {
-    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/accession",
+    "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/accession",
     "value": "ACC-0001"
   },
   "status": "available",

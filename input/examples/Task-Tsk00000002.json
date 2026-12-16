@@ -3,14 +3,14 @@
   "id": "Tsk00000002",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-task"
     ],
     "lastUpdated": "2026-03-01T08:00:01Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/task",
       "value": "Tsk00000002"
     },
     {

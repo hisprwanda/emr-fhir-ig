@@ -3,13 +3,13 @@
   "id": "TskA0000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-task"
     ]
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/task",
       "value": "TskA0000001"
     }
   ],
@@ -48,7 +48,7 @@
   "owner": {
     "type": "Organization",
     "identifier": {
-      "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+      "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
       "value": "DEMO-B"
     },
     "display": "lab-b"

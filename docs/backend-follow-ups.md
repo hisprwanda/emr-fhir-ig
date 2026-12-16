@@ -6,12 +6,13 @@ there. Phase 8 turns this list into a plan.
 
 Status: **open** unless marked otherwise.
 
-## F1. Rename to the confirmed names (before FHIR goes live anywhere)
+## F1. Rename to the agreed names (before FHIR goes live anywhere)
 
-Names confirmed for development (provisional): canonical base
-`https://fhir.hisprwanda.org/ehr`, package id `org.hisprwanda.fhir.ehr`. They
-may change once more before go-live; if so, the backend renames again in one
-go. See [naming-proposal.md](naming-proposal.md). The
+Names agreed on 2026-12-16: canonical base
+`https://fhir.hisp.tech/ehr`, package id `tech.hisp.fhir.ehr`. They
+replace the provisional names of 2026-12-07
+(`https://fhir.hisprwanda.org/ehr`). See
+[naming-proposal.md](naming-proposal.md). The
 file-by-file list is in its section "Backend files that must change". In
 short:
 
@@ -98,7 +99,7 @@ search parameters and operation as the backend's `/metadata`. Differences the
 backend should take over (`libs/fhir/src/mappers/capabilityStatement.ts`,
 `apps/fhir/src/services/capability.ts`):
 
-- `instantiates` = `https://fhir.hisprwanda.org/ehr/CapabilityStatement/hisp-ehr-server`
+- `instantiates` = `https://fhir.hisp.tech/ehr/CapabilityStatement/hisp-ehr-server`
   (the served one is `kind = instance`; the IG one is `kind = capability`).
 - `software.name` "HISP EHR" (see F1).
 - `rest.documentation`, `rest.security.description` and the

@@ -3,24 +3,24 @@
   "id": "FacA0000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-organization"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/organization",
       "value": "FacA0000001"
     },
     {
       "use": "usual",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+      "system": "https://fhir.hisp.tech/ehr/sid/facility-code",
       "value": "DHC-01"
     },
     {
       "use": "official",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+      "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
       "value": "NF-0001"
     }
   ],

@@ -3,14 +3,14 @@
   "id": "Prov0000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/practitioner",
       "value": "Prov0000001"
     },
     {
@@ -24,7 +24,7 @@
         ],
         "text": "Licence"
       },
-      "system": "https://fhir.hisprwanda.org/ehr/sid/practitioner-licence",
+      "system": "https://fhir.hisp.tech/ehr/sid/practitioner-licence",
       "value": "LIC-123",
       "period": {
         "end": "2027-12-31"

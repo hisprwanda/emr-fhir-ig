@@ -9,23 +9,23 @@
         "resourceType": "Organization",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-organization"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/organization",
             "value": "FacA0000001"
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "system": "https://fhir.hisp.tech/ehr/sid/facility-code",
             "value": "DHC-01"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
             "value": "NF-0001"
           }
         ],
@@ -51,7 +51,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
+        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
       }
     },
     {
@@ -60,13 +60,13 @@
         "resourceType": "Location",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/facility",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/facility",
             "value": "FacA0000001"
           }
         ],
@@ -95,7 +95,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Ffacility%7CFacA0000001"
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Ffacility%7CFacA0000001"
       }
     },
     {
@@ -104,13 +104,13 @@
         "resourceType": "Location",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/department",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/department",
             "value": "Dep00000001"
           }
         ],
@@ -125,7 +125,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fdepartment%7CDep00000001"
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fdepartment%7CDep00000001"
       }
     },
     {
@@ -134,13 +134,13 @@
         "resourceType": "Location",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/ward",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/ward",
             "value": "Ward0000001"
           }
         ],
@@ -167,7 +167,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Location?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fward%7CWard0000001"
+        "url": "Location?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fward%7CWard0000001"
       }
     }
   ]

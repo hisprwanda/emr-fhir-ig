@@ -3,14 +3,14 @@
   "id": "Obs00000010",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-observation"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/observation",
       "value": "Obs00000010"
     }
   ],
@@ -34,7 +34,7 @@
         "display": "Blood pressure panel with all children optional"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOMQGGYJAX9033",
         "display": "Pression Artérielle Systolique"
       }

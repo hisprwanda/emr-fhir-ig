@@ -3,19 +3,19 @@
   "id": "Ord00000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-service-request"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/order",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/order",
       "value": "Ord00000001"
     }
   ],
   "requisition": {
-    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/requisition",
+    "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/requisition",
     "value": "REQ-2026-0001"
   },
   "status": "active",
@@ -39,7 +39,7 @@
         "display": "Glucose [Mass/volume] in Serum or Plasma"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOGLU001",
         "display": "Glycémie"
       }

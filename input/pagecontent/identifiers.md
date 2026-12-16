@@ -4,15 +4,14 @@ Every profile, code system, value set and identifier system of this guide
 starts with the **canonical base**:
 
 ```
-https://fhir.hisprwanda.org/ehr
+https://fhir.hisp.tech/ehr
 ```
 
 It is a permanent **name**. It does not say where any server is. It is the
 same for every deployment, in every country, and is never configured. A
 deployment's API runs at its own address (`[base]`), which is something else.
 
-> The canonical base is provisional while the API is in development. Once
-> the EHR has sent data to another system with a name, that name never
+> Once the EHR has sent data to another system with a name, that name never
 > changes.
 
 ### Always match on system and value
@@ -25,11 +24,11 @@ both have a patient with MRN `MRN-55`. So a receiver must **always** compare
 
 | System | Who owns it | Fixed or configurable |
 |---|---|---|
-| `https://fhir.hisprwanda.org/ehr/sid/deployment/{deploymentId}/{kind}` | the EHR (the pattern) and the deployment (the id) | pattern fixed, see below |
-| `https://fhir.hisprwanda.org/ehr/sid/facility-code` | the EHR | fixed |
-| `https://fhir.hisprwanda.org/ehr/sid/national-facility-id` | the country's facility registry (the values) | fixed today; configurable per country is planned |
-| national id system | the country's national id authority | **configurable** per deployment (`NATIONAL_ID_SYSTEM`); `https://fhir.hisprwanda.org/ehr/sid/national-id` is only a default placeholder |
-| licence system | the licensing body | per provider (`licenseSystem`); `https://fhir.hisprwanda.org/ehr/sid/practitioner-licence` is only the default |
+| `https://fhir.hisp.tech/ehr/sid/deployment/{deploymentId}/{kind}` | the EHR (the pattern) and the deployment (the id) | pattern fixed, see below |
+| `https://fhir.hisp.tech/ehr/sid/facility-code` | the EHR | fixed |
+| `https://fhir.hisp.tech/ehr/sid/national-facility-id` | the country's facility registry (the values) | fixed today; configurable per country is planned |
+| national id system | the country's national id authority | **configurable** per deployment (`NATIONAL_ID_SYSTEM`); `https://fhir.hisp.tech/ehr/sid/national-id` is only a default placeholder |
+| licence system | the licensing body | per provider (`licenseSystem`); `https://fhir.hisp.tech/ehr/sid/practitioner-licence` is only the default |
 | other identifier types (passport, insurance card, ...) | the issuer | per identifier type (database); without one, a deployment-scoped system is used |
 
 All are described as [NamingSystems](artifacts.html#terminology-naming-systems).
@@ -39,7 +38,7 @@ All are described as [NamingSystems](artifacts.html#terminology-naming-systems).
 Ids that only mean something inside one EHR database use:
 
 ```
-https://fhir.hisprwanda.org/ehr/sid/deployment/{deploymentId}/{kind}
+https://fhir.hisp.tech/ehr/sid/deployment/{deploymentId}/{kind}
 ```
 
 **The deployment id is the name of the database the records come from.**
@@ -72,7 +71,7 @@ deployment-scoped system:
 ```json
 {
   "use": "secondary",
-  "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+  "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/patient",
   "value": "Pat00000001"
 }
 ```

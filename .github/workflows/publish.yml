@@ -78,7 +78,7 @@ jobs:
       - name: Validate examples
         run: scripts/validate-examples.sh
 
-      # The canonical URL is https://fhir.hisprwanda.org/ehr, so the guide is
+      # The canonical URL is https://fhir.hisp.tech/ehr, so the guide is
       # served under /ehr/. The root only redirects to it.
       - name: Lay out the site
         run: |

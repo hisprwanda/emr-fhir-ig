@@ -8,7 +8,7 @@ is sent as:
    SNOMED CT, then any other mapped system;
 2. **always** one coding in the
    [local concept system](CodeSystem-local-concept.html)
-   (`https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept`) with the local
+   (`https://fhir.hisp.tech/ehr/CodeSystem/local-concept`) with the local
    code and name;
 3. `text` = the concept name.
 
@@ -16,7 +16,7 @@ is sent as:
 "code": {
   "coding": [
     { "system": "http://loinc.org", "code": "2345-7", "display": "Glucose [Mass/volume] in Serum or Plasma" },
-    { "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept", "code": "DEMOGLU001", "display": "Glycémie" }
+    { "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept", "code": "DEMOGLU001", "display": "Glycémie" }
   ],
   "text": "Glycémie"
 }
@@ -33,8 +33,8 @@ language of the deployment (often French).
 | `http://id.who.int/icd/release/11/mms` | diagnoses |
 | `http://www.whocc.no/atc` | medicines |
 | `http://snomed.info/sct` | mapped concepts; the lab order category |
-| `https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml` | WHO Essential Medicines List codes |
-| `https://fhir.hisprwanda.org/ehr/CodeSystem/vaccine` | the EHR vaccine list |
+| `https://fhir.hisp.tech/ehr/CodeSystem/who-eml` | WHO Essential Medicines List codes |
+| `https://fhir.hisp.tech/ehr/CodeSystem/vaccine` | the EHR vaccine list |
 | `http://unitsofmeasure.org` (UCUM) | units |
 | HL7 code systems | statuses, categories, interpretation, identifier types |
 

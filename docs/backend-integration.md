@@ -12,11 +12,11 @@ with the full IG, under the new names:
 
 | | Today (backend) | After |
 |---|---|---|
-| Canonical base | the old base (`libs/fhir/src/constants/canonical.ts`) | `https://fhir.hisprwanda.org/ehr` |
+| Canonical base | the old base (`libs/fhir/src/constants/canonical.ts`) | `https://fhir.hisp.tech/ehr` |
 | Profiles | `fhir-ig/input/fsh/profiles/*.fsh`, URLs `.../StructureDefinition/<OldName>` | this repo, ids `hisp-ehr-*` |
 | Condition extension | `.../StructureDefinition/case-status` | `.../StructureDefinition/condition-case-status` |
-| Validation | `scripts/fhir/validate.sh` against `fhir-ig/fsh-generated` | against the pinned release of `org.hisprwanda.fhir.ehr` |
-| Human guide | the "FHIR API" section in the docs site | `https://fhir.hisprwanda.org/ehr/` (the docs site links to it) |
+| Validation | `scripts/fhir/validate.sh` against `fhir-ig/fsh-generated` | against the pinned release of `tech.hisp.fhir.ehr` |
+| Human guide | the "FHIR API" section in the docs site | `https://fhir.hisp.tech/ehr/` (the docs site links to it) |
 
 The full old → new table and the list of every backend file to change, with
 line numbers, is in [`naming-proposal.md`](naming-proposal.md#backend-files-that-must-change).
@@ -27,7 +27,7 @@ One backend PR, `feat(fhir): use the HISP EHR IG names`. In order:
 
 1. **Constants** (this changes every output):
    - `libs/fhir/src/constants/canonical.ts`: `FHIR_CANONICAL_BASE =
-     'https://fhir.hisprwanda.org/ehr'`.
+     'https://fhir.hisp.tech/ehr'`.
    - `libs/fhir/src/constants/profiles.ts`: map each resource type to the
      profile id of this IG (`hisp-ehr-patient`, ..., see
      [`naming-proposal.md`](naming-proposal.md#profiles)); `profileUrl()`
@@ -61,7 +61,7 @@ not against its own copy of the profiles.
 - Pin the version in one place, for example `scripts/fhir/versions.env`:
 
   ```
-  IG_PACKAGE=org.hisprwanda.fhir.ehr
+  IG_PACKAGE=tech.hisp.fhir.ehr
   IG_VERSION=0.1.0
   VALIDATOR_VERSION=7.0.9
   ```
@@ -79,7 +79,7 @@ not against its own copy of the profiles.
     ...)
   ```
 
-  (Once the package is on packages.fhir.org, `-ig org.hisprwanda.fhir.ehr#0.1.0`
+  (Once the package is on packages.fhir.org, `-ig tech.hisp.fhir.ehr#0.1.0`
   is enough.)
 - Stop validating `fhir-ig/fsh-generated/resources` (the definitions are
   validated in this repository).

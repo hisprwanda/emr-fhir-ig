@@ -33,7 +33,7 @@ on the resource's [source identifier](identifiers.html#the-source-identifier):
   "resource": { "resourceType": "Patient", "identifier": [ ... ], ... },
   "request": {
     "method": "PUT",
-    "url": "Patient?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
+    "url": "Patient?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
   }
 }
 ```

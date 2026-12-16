@@ -9,23 +9,23 @@
         "resourceType": "Organization",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-organization"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/organization",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/organization",
             "value": "FacA0000001"
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/facility-code",
+            "system": "https://fhir.hisp.tech/ehr/sid/facility-code",
             "value": "DHC-01"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
             "value": "NF-0001"
           }
         ],
@@ -51,7 +51,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
+        "url": "Organization?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Forganization%7CFacA0000001"
       }
     },
     {
@@ -60,13 +60,13 @@
         "resourceType": "Practitioner",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/practitioner",
             "value": "Prov0000001"
           },
           {
@@ -80,7 +80,7 @@
               ],
               "text": "Licence"
             },
-            "system": "https://fhir.hisprwanda.org/ehr/sid/practitioner-licence",
+            "system": "https://fhir.hisp.tech/ehr/sid/practitioner-licence",
             "value": "LIC-123",
             "period": {
               "end": "2027-12-31"
@@ -113,7 +113,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Practitioner?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpractitioner%7CProv0000001"
+        "url": "Practitioner?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpractitioner%7CProv0000001"
       }
     },
     {
@@ -122,13 +122,13 @@
         "resourceType": "PractitionerRole",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner-role"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner-role"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/practitioner-role",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/practitioner-role",
             "value": "Prov0000001-FacA0000001"
           }
         ],
@@ -149,7 +149,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "PractitionerRole?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpractitioner-role%7CProv0000001-FacA0000001"
+        "url": "PractitionerRole?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpractitioner-role%7CProv0000001-FacA0000001"
       }
     },
     {
@@ -158,18 +158,18 @@
         "resourceType": "Patient",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-patient"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/patient",
             "value": "Pat00000001"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-id",
             "value": "NID-0001",
             "type": {
               "coding": [
@@ -183,7 +183,7 @@
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/mrn",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/mrn",
             "value": "MRN-55",
             "type": {
               "coding": [
@@ -234,7 +234,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Patient?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
+        "url": "Patient?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
       }
     }
   ]

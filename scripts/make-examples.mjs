@@ -15,7 +15,7 @@ import path from 'node:path';
 
 const DIR = path.resolve('input/examples');
 const BASE = 'https://ehr.demo-hospital.test/fhir';
-const CANONICAL = 'https://fhir.hisprwanda.org/ehr';
+const CANONICAL = 'https://fhir.hisp.tech/ehr';
 const DEPLOYMENT = 'demo-hospital';
 
 const load = (type, id) =>

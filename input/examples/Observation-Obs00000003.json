@@ -3,14 +3,14 @@
   "id": "Obs00000003",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-observation"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/observation",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/observation",
       "value": "Obs00000003"
     }
   ],
@@ -34,7 +34,7 @@
         "display": "Plasmodium sp Ag [Identifier] in Blood by Rapid immunoassay"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOTDR001",
         "display": "TDR paludisme"
       }
@@ -56,7 +56,7 @@
         "display": "Positive"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOPOS001",
         "display": "Positif"
       }

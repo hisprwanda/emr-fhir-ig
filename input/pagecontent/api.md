@@ -9,7 +9,7 @@ the deployment, for example `https://ehr.demo-hospital.test/fhir`. In this
 guide `[base]` means that URL.
 
 The base URL is **not** the canonical URL of this guide. The canonical URL
-(`https://fhir.hisprwanda.org/ehr`) is a permanent name for profiles, code
+(`https://fhir.hisp.tech/ehr`) is a permanent name for profiles, code
 systems and identifier systems. It never changes with the server.
 
 The whole API answers `404` when FHIR is switched off in a deployment.
@@ -74,7 +74,7 @@ may see. A resource of another facility is `404`, as if it did not exist.
 Example: [search for a patient by national id](Bundle-search-patient.html).
 
 ```
-GET [base]/Patient?identifier=https://fhir.hisprwanda.org/ehr/sid/national-id|NID-0001
+GET [base]/Patient?identifier=https://fhir.hisp.tech/ehr/sid/national-id|NID-0001
 ```
 
 ### Paging
