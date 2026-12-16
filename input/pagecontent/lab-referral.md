@@ -55,8 +55,8 @@ A sends one `transaction` Bundle to B's base
 | Specimen | the samples of the ServiceRequests |
 
 **The owner** identifies B by its national facility id
-(`https://fhir.hisprwanda.org/ehr/sid/national-facility-id`) or its facility
-code (`https://fhir.hisprwanda.org/ehr/sid/facility-code`). A value without a
+(`https://fhir.hisp.tech/ehr/sid/national-facility-id`) or its facility
+code (`https://fhir.hisp.tech/ehr/sid/facility-code`). A value without a
 system is tried as both.
 
 B checks the bundle. It is refused with `422` (an OperationOutcome) when:

@@ -3,14 +3,14 @@
   "id": "Imm00000003",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-immunization"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-immunization"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/immunization",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/immunization",
       "value": "Imm00000003"
     }
   ],
@@ -26,12 +26,12 @@
         "display": "tuberculosis, live attenuated"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOBCG001",
         "display": "Vaccin BCG"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/vaccine",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/vaccine",
         "code": "BCG",
         "display": "BCG"
       }

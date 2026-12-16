@@ -2,24 +2,23 @@
 
 ## Where it is published
 
-- Site: `https://fhir.hisprwanda.org/ehr/`, the same address as the
+- Site: `https://fhir.hisp.tech/ehr/`, the same address as the
   canonical URL, so every canonical URL of a profile or code system opens
   its page.
 - Hosting: GitHub Pages, by `.github/workflows/publish.yml`.
-- Package: `org.hisprwanda.fhir.ehr`, attached to each GitHub release as
+- Package: `tech.hisp.fhir.ehr`, attached to each GitHub release as
   `package.tgz`.
 
-The names are provisional while the API is in development (see
-`docs/naming-proposal.md`). After the first release that the backend uses in
+The names were agreed on 2026-12-16 (see `docs/naming-proposal.md`). After the first release that the backend uses in
 production, the canonical URL and the package id **never** change.
 
 ## One-time setup
 
 1. In the GitHub repository, **Settings → Pages → Source: GitHub Actions**.
-2. DNS for `hisprwanda.org`: add a `CNAME` record
+2. DNS for `hisp.tech`: add a `CNAME` record
    `fhir` → `<github-owner>.github.io` (the account or organization that owns
    the repository).
-3. In **Settings → Pages → Custom domain**, enter `fhir.hisprwanda.org`, wait
+3. In **Settings → Pages → Custom domain**, enter `fhir.hisp.tech`, wait
    for the DNS check, then tick **Enforce HTTPS**.
 4. Optional: verify the domain for the organization in GitHub
    (Settings → Pages → Verified domains) so no one else can claim it.
@@ -85,4 +84,4 @@ Every push to `main` also publishes, so the site always shows the latest
   `package-list.json` (the HL7 publication history format).
 - **FHIR package registry.** The package can be published to
   [packages.fhir.org](https://packages.fhir.org) by listing the release
-  `package.tgz` there. Not done while the names are provisional.
+  `package.tgz` there. Not done while the IG is a draft.

@@ -9,18 +9,18 @@
         "resourceType": "Patient",
         "meta": {
           "profile": [
-            "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient"
+            "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-patient"
           ]
         },
         "identifier": [
           {
             "use": "secondary",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/patient",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/patient",
             "value": "Pat00000001"
           },
           {
             "use": "official",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/national-id",
+            "system": "https://fhir.hisp.tech/ehr/sid/national-id",
             "value": "NID-0001",
             "type": {
               "coding": [
@@ -34,7 +34,7 @@
           },
           {
             "use": "usual",
-            "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/mrn",
+            "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/mrn",
             "value": "MRN-55",
             "type": {
               "coding": [
@@ -85,7 +85,7 @@
       },
       "request": {
         "method": "PUT",
-        "url": "Patient?identifier=https%3A%2F%2Ffhir.hisprwanda.org%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
+        "url": "Patient?identifier=https%3A%2F%2Ffhir.hisp.tech%2Fehr%2Fsid%2Fdeployment%2Fdemo-hospital%2Fpatient%7CPat00000001"
       }
     }
   ]

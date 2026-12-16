@@ -16,7 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OLD_BASE = 'https://fhir.eseni.hisp.tech';
-const NEW_BASE = 'https://fhir.hisprwanda.org/ehr';
+const NEW_BASE = 'https://fhir.hisp.tech/ehr';
 
 const src = process.argv[2];
 if (!src || !fs.existsSync(src)) {

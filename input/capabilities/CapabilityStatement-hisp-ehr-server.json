@@ -1,7 +1,7 @@
 {
   "resourceType": "CapabilityStatement",
   "id": "hisp-ehr-server",
-  "url": "https://fhir.hisprwanda.org/ehr/CapabilityStatement/hisp-ehr-server",
+  "url": "https://fhir.hisp.tech/ehr/CapabilityStatement/hisp-ehr-server",
   "name": "HispEhrServer",
   "title": "HISP EHR FHIR server",
   "status": "draft",
@@ -39,7 +39,7 @@
       "resource": [
         {
           "type": "AllergyIntolerance",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-allergy-intolerance",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-allergy-intolerance",
           "interaction": [
             {
               "code": "read"
@@ -92,7 +92,7 @@
         },
         {
           "type": "Condition",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-condition",
           "interaction": [
             {
               "code": "read"
@@ -127,7 +127,7 @@
         },
         {
           "type": "DiagnosticReport",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-diagnostic-report",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-diagnostic-report",
           "interaction": [
             {
               "code": "read"
@@ -166,7 +166,7 @@
         },
         {
           "type": "Encounter",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-encounter",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-encounter",
           "interaction": [
             {
               "code": "read"
@@ -205,7 +205,7 @@
         },
         {
           "type": "Immunization",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-immunization",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-immunization",
           "interaction": [
             {
               "code": "read"
@@ -240,7 +240,7 @@
         },
         {
           "type": "Location",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-location",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-location",
           "interaction": [
             {
               "code": "read"
@@ -262,7 +262,7 @@
         },
         {
           "type": "MedicationDispense",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-dispense",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-medication-dispense",
           "interaction": [
             {
               "code": "read"
@@ -293,7 +293,7 @@
         },
         {
           "type": "MedicationRequest",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-medication-request",
           "interaction": [
             {
               "code": "read"
@@ -328,7 +328,7 @@
         },
         {
           "type": "Observation",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-observation",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-observation",
           "interaction": [
             {
               "code": "read"
@@ -375,7 +375,7 @@
         },
         {
           "type": "Organization",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-organization",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-organization",
           "interaction": [
             {
               "code": "read"
@@ -398,7 +398,7 @@
         },
         {
           "type": "Patient",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-patient",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-patient",
           "interaction": [
             {
               "code": "read"
@@ -453,7 +453,7 @@
         },
         {
           "type": "Practitioner",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner",
           "interaction": [
             {
               "code": "read"
@@ -476,7 +476,7 @@
         },
         {
           "type": "PractitionerRole",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-practitioner-role",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-practitioner-role",
           "interaction": [
             {
               "code": "read"
@@ -498,7 +498,7 @@
         },
         {
           "type": "ServiceRequest",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-service-request",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-service-request",
           "interaction": [
             {
               "code": "read"
@@ -541,7 +541,7 @@
         },
         {
           "type": "Specimen",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-specimen",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-specimen",
           "interaction": [
             {
               "code": "read"
@@ -568,7 +568,7 @@
         },
         {
           "type": "Task",
-          "profile": "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task",
+          "profile": "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-task",
           "interaction": [
             {
               "code": "read"
@@ -593,7 +593,7 @@
       "interaction": [
         {
           "code": "transaction",
-          "documentation": "Lab referrals only: one Task (intent order) with its ServiceRequests, Patient and Specimens. See https://fhir.hisprwanda.org/ehr/lab-referral.html"
+          "documentation": "Lab referrals only: one Task (intent order) with its ServiceRequests, Patient and Specimens. See https://fhir.hisp.tech/ehr/lab-referral.html"
         }
       ]
     }

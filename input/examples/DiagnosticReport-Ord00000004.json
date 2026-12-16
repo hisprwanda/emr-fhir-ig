@@ -3,14 +3,14 @@
   "id": "Ord00000004",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-diagnostic-report"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-diagnostic-report"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/lab-report",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/lab-report",
       "value": "Ord00000004"
     }
   ],
@@ -39,7 +39,7 @@
         "display": "Glucose [Mass/volume] in Serum or Plasma"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOGLU001",
         "display": "Glycémie"
       }

@@ -7,7 +7,7 @@
 // Differences from the backend are listed in docs/backend-follow-ups.md.
 import fs from 'node:fs';
 
-const CANONICAL = 'https://fhir.hisprwanda.org/ehr';
+const CANONICAL = 'https://fhir.hisp.tech/ehr';
 const sd = (id) => `${CANONICAL}/StructureDefinition/${id}`;
 const LAST_UPDATED = ['_lastUpdated', 'date', 'Only listed by the backend for some types; it works on every type except Task.'];
 

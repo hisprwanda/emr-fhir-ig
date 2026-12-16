@@ -14,9 +14,9 @@ This Implementation Guide (IG) is the public contract for that API:
 - how other systems **talk to it** ([API](api.html), [Security](security.html)).
 
 > **Status: draft.** This guide is being written while the FHIR API is in
-> development. It describes the backend as it is today. Names, including the
-> canonical URL `https://fhir.hisprwanda.org/ehr`, may still change before
-> the API goes live.
+> development. It describes the backend as it is today. The
+> canonical URL `https://fhir.hisp.tech/ehr` is agreed; other content may
+> still change before the API goes live.
 
 ### One guide for every country and every brand
 

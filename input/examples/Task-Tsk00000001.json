@@ -3,18 +3,18 @@
   "id": "Tsk00000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-task"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-task"
     ],
     "lastUpdated": "2026-03-02T10:30:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/task",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/task",
       "value": "Tsk00000001"
     },
     {
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-clinic/task",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-clinic/task",
       "value": "TskA0000001",
       "use": "official"
     }
@@ -48,7 +48,7 @@
   "lastModified": "2026-03-02T10:30:00Z",
   "requester": {
     "identifier": {
-      "system": "https://fhir.hisprwanda.org/ehr/sid/national-facility-id",
+      "system": "https://fhir.hisp.tech/ehr/sid/national-facility-id",
       "value": "DEMO-A"
     },
     "display": "Demo Facility A",

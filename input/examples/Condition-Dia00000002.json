@@ -3,13 +3,13 @@
   "id": "Dia00000002",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-condition"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-condition"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "extension": [
     {
-      "url": "https://fhir.hisprwanda.org/ehr/StructureDefinition/condition-case-status",
+      "url": "https://fhir.hisp.tech/ehr/StructureDefinition/condition-case-status",
       "extension": [
         {
           "url": "caseStatus",
@@ -25,7 +25,7 @@
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/condition",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/condition",
       "value": "Dia00000002"
     }
   ],
@@ -61,7 +61,7 @@
   "code": {
     "coding": [
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOTYP001",
         "display": "Fièvre typhoïde"
       }

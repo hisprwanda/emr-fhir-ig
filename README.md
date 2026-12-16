@@ -7,9 +7,9 @@ IG is the public contract for that API: what the EHR sends, what it accepts,
 which codes and identifiers it uses, and how other systems talk to it.
 
 - Status: **draft**, version 0.1.0.
-- Canonical base: `https://fhir.hisprwanda.org/ehr` (provisional, see
+- Canonical base: `https://fhir.hisp.tech/ehr` (agreed, see
   [docs/naming-proposal.md](docs/naming-proposal.md)).
-- Package id: `org.hisprwanda.fhir.ehr`.
+- Package id: `tech.hisp.fhir.ehr`.
 - Deployments may carry a local brand name. They all follow this IG.
 
 ## Build it locally

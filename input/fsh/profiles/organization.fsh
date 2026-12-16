@@ -9,12 +9,12 @@ Description: "A health facility of the EHR (health_facility)."
 * identifier[facilityCode] ^short = "The EHR facility code"
 * identifier[facilityCode].use = #usual
 * identifier[facilityCode].system 1..1
-* identifier[facilityCode].system = "https://fhir.hisprwanda.org/ehr/sid/facility-code"
+* identifier[facilityCode].system = "https://fhir.hisp.tech/ehr/sid/facility-code"
 * identifier[facilityCode].value 1..1
 * identifier[nationalFacilityId] ^short = "The id in the national facility registry"
 * identifier[nationalFacilityId].use = #official
 * identifier[nationalFacilityId].system 1..1
-* identifier[nationalFacilityId].system = "https://fhir.hisprwanda.org/ehr/sid/national-facility-id"
+* identifier[nationalFacilityId].system = "https://fhir.hisp.tech/ehr/sid/national-facility-id"
 * identifier[nationalFacilityId].value 1..1
 * active 1..1 MS
 * type 0..1 MS

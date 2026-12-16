@@ -3,14 +3,14 @@
   "id": "Pri00000001",
   "meta": {
     "profile": [
-      "https://fhir.hisprwanda.org/ehr/StructureDefinition/hisp-ehr-medication-request"
+      "https://fhir.hisp.tech/ehr/StructureDefinition/hisp-ehr-medication-request"
     ],
     "lastUpdated": "2026-03-02T09:15:00Z"
   },
   "identifier": [
     {
       "use": "secondary",
-      "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription-item",
+      "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/prescription-item",
       "value": "Pri00000001"
     }
   ],
@@ -25,11 +25,11 @@
         "display": "amoxicillin"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/who-eml",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/who-eml",
         "code": "J01CA04"
       },
       {
-        "system": "https://fhir.hisprwanda.org/ehr/CodeSystem/local-concept",
+        "system": "https://fhir.hisp.tech/ehr/CodeSystem/local-concept",
         "code": "DEMOAMX001",
         "display": "Amoxicilline"
       }
@@ -53,7 +53,7 @@
     }
   ],
   "groupIdentifier": {
-    "system": "https://fhir.hisprwanda.org/ehr/sid/deployment/demo-hospital/prescription",
+    "system": "https://fhir.hisp.tech/ehr/sid/deployment/demo-hospital/prescription",
     "value": "RX-0001"
   },
   "dosageInstruction": [

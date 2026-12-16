@@ -6,7 +6,7 @@ The FHIR package of this guide, for validators and other tools:
 Use it with the HL7 validator:
 
 ```
-java -jar validator_cli.jar -version 4.0.1 -ig org.hisprwanda.fhir.ehr#0.1.0 my-resource.json
+java -jar validator_cli.jar -version 4.0.1 -ig tech.hisp.fhir.ehr#0.1.0 my-resource.json
 ```
 
 ### Definitions and examples
